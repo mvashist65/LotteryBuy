@@ -1,4 +1,4 @@
-# Reachable Return
+# ScratchWise
 
 Works out how much of a Texas scratch-off ticket's advertised return a normal
 player can actually reach, and how much of it is jackpot money that will never

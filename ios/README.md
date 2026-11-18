@@ -1,4 +1,4 @@
-# Reachable — native iOS app
+# ScratchWise — native iOS app
 
 SwiftUI, no third-party dependencies, no backend. Written on a Windows machine
 and **never compiled**, so treat the first build as a debugging session rather

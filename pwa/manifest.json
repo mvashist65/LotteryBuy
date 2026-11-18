@@ -1,6 +1,6 @@
 {
-  "name": "Reachable Return",
-  "short_name": "Reachable",
+  "name": "ScratchWise",
+  "short_name": "ScratchWise",
   "description": "What a Texas scratch ticket actually returns.",
   "start_url": "./index.html",
   "scope": "./",

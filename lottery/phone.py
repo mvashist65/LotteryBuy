@@ -35,8 +35,8 @@ ROOT = os.path.dirname(HERE)
 PWA = os.path.join(ROOT, "pwa")
 
 MANIFEST = {
-    "name": "Reachable Return",
-    "short_name": "Reachable",
+    "name": "ScratchWise",
+    "short_name": "ScratchWise",
     "description": "What a Texas scratch ticket actually returns.",
     "start_url": "./index.html",
     "scope": "./",
@@ -146,12 +146,12 @@ def _write(path, text):
         f.write(text)
 
 
-TEMPLATE = r"""<title>Reachable</title>
+TEMPLATE = r"""<title>ScratchWise</title>
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,maximum-scale=5">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-<meta name="apple-mobile-web-app-title" content="Reachable">
+<meta name="apple-mobile-web-app-title" content="ScratchWise">
 <meta name="theme-color" content="#F5F5F1" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#10151A" media="(prefers-color-scheme: dark)">
 <link rel="apple-touch-icon" href="__ICON__">
@@ -361,7 +361,7 @@ tr.gone td{color:var(--ink-3)}
 <div class="app">
   <header class="top">
     <div class="top-row">
-      <div class="brand">Reachable Return</div>
+      <div class="brand">ScratchWise</div>
       <div class="asof">as of <span id="asOf" class="num"></span></div>
       <button class="iconbtn" id="infoBtn" aria-label="How these numbers are built">i</button>
     </div>

@@ -1,4 +1,4 @@
-# App Store listing — Reachable
+# App Store listing — ScratchWise
 
 Everything to paste into App Store Connect, field by field, plus the
 submission checklist. Character limits are Apple's; every entry below is
@@ -8,7 +8,7 @@ already inside them.
 
 | Field | Value |
 | --- | --- |
-| App name (30 chars max) | `Reachable` — if taken, use `Reachable Return` (16) or `Reachable: Scratch-Off Value` (28) |
+| App name (30 chars max) | `ScratchWise` (11) — if taken, use `ScratchWise: Scratch-Off Odds` (29). Renamed from "Reachable" on 2026-11-18 |
 | Subtitle (30 chars max) | `What a ticket really returns` (28) |
 | Bundle ID | `com.madhuvashist.reachable` (set 2026-11-16). Previously: `com.reachable.app` in `ios/project.yml` is a placeholder — register your own (e.g. `com.madhuvashist.reachable`) under developer.apple.com → Certificates → Identifiers, update `project.yml`, rerun `xcodegen generate`. |
 | Primary category | Reference |
@@ -28,7 +28,7 @@ already inside them.
 > A scratch ticket advertises a return. Most of that number is jackpot money
 > you will never see.
 >
-> Reachable splits every Texas scratch-off's return into what a normal
+> ScratchWise splits every Texas scratch-off's return into what a normal
 > player can actually reach and what is locked in a handful of top prizes,
 > then ranks all the games by what remains today — not what was printed at
 > launch.
@@ -36,7 +36,7 @@ already inside them.
 > Texas publishes four facts for every scratch game: how many tickets were
 > printed, every prize level, how many of each were printed, and how many
 > have been claimed. That is enough to reconstruct the economics of every
-> game on the shelf. Reachable does that arithmetic and shows you the
+> game on the shelf. ScratchWise does that arithmetic and shows you the
 > result.
 >
 > WHAT YOU SEE
@@ -69,7 +69,7 @@ already inside them.
 >
 > An honest note: no scratch game has positive expected value, and none can.
 > The best ticket in Texas still returns about 76 cents on the dollar before
-> tax. Reachable exists to make the cost legible, not to recommend a
+> tax. ScratchWise exists to make the cost legible, not to recommend a
 > purchase. If you play, know exactly what you are buying.
 >
 > Not affiliated with or endorsed by the Texas Lottery or the Texas
@@ -120,7 +120,7 @@ for review smoothness.
 
 ## App Review notes (paste into the Review Information box)
 
-> Reachable is an informational reference app. It computes the expected
+> ScratchWise is an informational reference app. It computes the expected
 > return of Texas Lottery scratch-off games from the Texas Lottery's
 > own published data (prize structures, print runs, and daily
 > claim counts, all public). It does not sell lottery tickets, facilitate

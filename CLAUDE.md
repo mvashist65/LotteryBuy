@@ -1,11 +1,11 @@
-# Reachable — handoff notes
+# ScratchWise — handoff notes
 
 Read this first. It is the state of the project as of 2026-11-18, written so
 a new Claude session (or person) can continue without the earlier chats.
 
 ## What this is
 
-**Reachable** ranks every Texas scratch-off game by how much of the ticket
+**ScratchWise** (called "Reachable" until 2026-11-18) ranks every Texas scratch-off game by how much of the ticket
 price a normal player can actually win back ("reachable return"), separating
 that from jackpot money nobody realistically meets. All data comes from the
 Texas Lottery's own published prize tables and daily claim counts.
@@ -49,6 +49,10 @@ requests from GitHub's servers. Until then, the PWA is updated by dragging
   health) was dropped: those health terms rest on 4–10 tickets per game, so
   one claim reshuffled the list. Health is still computed and shown as the
   "Big prizes surviving" tag. The score chip was removed from the cards.
+- **App name is "ScratchWise"** (2026-11-18, Madhu's choice; it was
+  "Reachable"). Only the user-facing name changed. The Xcode project, target,
+  scheme, bundle ID and the term "reachable return" keep the old word on
+  purpose. The app's purpose is educational, for people who buy scratch-offs.
 - **Staleness warning** shows on every build once the data is 7+ days old.
 - **No Google Fonts**; system fonts only. The web app makes no outside requests.
 - **Tax model**: 0% below $2,000 (the 2026 federal W-2G reporting
@@ -87,7 +91,7 @@ Still to do, in this order:
    `/privacy.html` and `/support.html`, then replace the two
    `YOUR-SITE.netlify.app` placeholders in `APP_STORE_LISTING.md` with the
    real address.
-2. **App Store Connect**: create the app record (iOS, name "Reachable",
+2. **App Store Connect**: create the app record (iOS, name "ScratchWise",
    bundle ID above, any SKU such as `reachable-001`). The bundle ID is
    permanent once this exists.
 3. **Xcode**: destination "Any iOS Device (arm64)" → Product → Archive →

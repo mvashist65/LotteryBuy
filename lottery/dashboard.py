@@ -65,7 +65,7 @@ def build():
     return out
 
 
-TEMPLATE = r"""<title>Reachable Return</title>
+TEMPLATE = r"""<title>ScratchWise</title>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <style>
 :root{

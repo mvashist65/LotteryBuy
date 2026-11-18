@@ -88,7 +88,7 @@ struct ContentView: View {
             }
             .background(Theme.paper)
             .scrollDismissesKeyboard(.immediately)
-            .navigationTitle("Reachable")
+            .navigationTitle("ScratchWise")
             .navigationBarTitleDisplayMode(.inline)
             .toolbar {
                 ToolbarItem(placement: .navigationBarTrailing) {
