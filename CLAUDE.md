@@ -31,6 +31,11 @@ python3 refresh.py            # scrape texaslottery.com, recompute, rebuild ever
 python3 lottery/verify_ios.py # check seed.json and the iOS refresh path without a Mac
 ```
 
+`appstore/USER_GUIDE.pdf` is built by `python3 lottery/user_guide.py`, which
+needs `pip install reportlab pillow` (the only third-party packages here). It
+is not part of `refresh.py`; rerun it when the app's name, controls, tax
+bands or disclaimers change, or when `01-list.png` is retaken.
+
 `refresh.py` refuses to render if fewer than 50 games parse, so a site
 change fails loudly. In Xcode: ⌘U runs the 12 tests (they passed on
 2026-11-16 on the iPhone 17 and iPhone 18 Pro Max simulators).
