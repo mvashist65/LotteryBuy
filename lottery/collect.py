@@ -200,7 +200,7 @@ def collect():
     csv_as_of = m.group(1) if m else None
     csv_games = parse_csv(csv_text)
 
-    games, failures, missing = [], [], []
+    games, failures, missing, ended = [], [], [], []
     for i, path in enumerate(urls, 1):
         raw = fetch(BASE + path, allow_missing=True)
         if raw is None:
@@ -220,7 +220,17 @@ def collect():
             if listed:
                 g["start_date"], g["price"], g["closing"] = listed
             else:
-                g["closing"] = None
+                # On its end-of-game date Texas takes a game off the listing
+                # but can leave its detail link on the index for a while. It
+                # is no longer sold, and it has no price, start date or
+                # closing flag here, so treat it like any other ended game.
+                ended.append({"game_no": g["game_no"], "name": g["name"]})
+                print(
+                    "  [%2d/%d] %-40s ENDED (off the listing), skipped"
+                    % (i, len(urls), g["name"][:40])
+                )
+                time.sleep(DELAY)
+                continue
 
             # cross-check prize counts against the CSV export
             ref = csv_games.get(g["game_no"])
@@ -263,6 +273,7 @@ def collect():
         "game_count": len(games),
         "unparsed": failures,
         "missing_pages": missing,
+        "ended": ended,
         "games": games,
     }
 
