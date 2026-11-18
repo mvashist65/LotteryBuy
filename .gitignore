@@ -1,0 +1,15 @@
+__pycache__/
+.DS_Store
+xcuserdata/
+*.tgz
+
+# The empty Xcode template with its own git history; the real app is ios/
+/LotteryBuying/
+
+# Personal working notes - keep these out of a public repository
+/Compare Lottery Payouts.htm
+/Compare Lottery Payouts_files/
+/RawThoughtsOnLotteryBuyingApp.docx
+
+# Files waiting for manual deletion
+/_to_delete/

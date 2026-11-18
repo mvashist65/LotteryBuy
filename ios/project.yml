@@ -1,0 +1,64 @@
+# XcodeGen spec. On the Mac:  brew install xcodegen && xcodegen generate
+#
+# Nothing here is precious - if you would rather not install XcodeGen, make a
+# blank iOS App in Xcode named Reachable and drag Sources/ and Resources/ in.
+# The settings below are only what a plain SwiftUI app needs.
+
+name: Reachable
+
+options:
+  bundleIdPrefix: com.madhuvashist
+  deploymentTarget:
+    iOS: "16.0"
+  createIntermediateGroups: true
+
+targets:
+  Reachable:
+    type: application
+    platform: iOS
+    sources:
+      - path: Sources
+      - path: Resources
+        buildPhase: resources
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.madhuvashist.reachable
+        PRODUCT_NAME: Reachable
+        MARKETING_VERSION: "1.0"
+        CURRENT_PROJECT_VERSION: "1"
+        SWIFT_VERSION: "5.9"
+        TARGETED_DEVICE_FAMILY: "1"          # iPhone only
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        GENERATE_INFOPLIST_FILE: YES
+        INFOPLIST_KEY_CFBundleDisplayName: Reachable
+        INFOPLIST_KEY_ITSAppUsesNonExemptEncryption: NO
+        INFOPLIST_KEY_UILaunchScreen_Generation: YES
+        INFOPLIST_KEY_UISupportedInterfaceOrientations: UIInterfaceOrientationPortrait
+        DEVELOPMENT_TEAM: G5ZVXS265J
+        CODE_SIGN_STYLE: Automatic
+
+  ReachableTests:
+    type: bundle.unit-test
+    platform: iOS
+    sources:
+      - path: Tests
+      - path: Resources          # the tests read seed.json to check the engine
+        buildPhase: resources
+    dependencies:
+      - target: Reachable
+    settings:
+      base:
+        SWIFT_VERSION: "5.9"
+        GENERATE_INFOPLIST_FILE: YES
+
+schemes:
+  Reachable:
+    build:
+      targets:
+        Reachable: all
+    run:
+      config: Debug
+    test:
+      config: Debug
+      targets:
+        - ReachableTests

@@ -1,0 +1,51 @@
+# Daily: scrape texaslottery.com, rebuild every page, commit the snapshot, and
+# publish pwa/ to GitHub Pages.
+#
+# One-time setup: push this folder to a GitHub repository, then in the repo's
+# Settings -> Pages set Source to "GitHub Actions". Run it once by hand from
+# the Actions tab to confirm the scrape works from GitHub's network.
+name: Refresh data and deploy
+
+on:
+  schedule:
+    - cron: "17 13 * * *"   # 13:17 UTC, about 7-8am in Texas
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: refresh
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Collect, analyse, render
+        run: python refresh.py
+
+      - name: Commit the snapshot and rebuilt pages
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data dashboard.html iphone.html pwa ios/Resources
+          git diff --cached --quiet || git commit -m "Data refresh $(date -u +%F)"
+          git push
+
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: pwa
+      - id: deploy
+        uses: actions/deploy-pages@v4
