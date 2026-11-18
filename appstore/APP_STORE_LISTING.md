@@ -9,7 +9,7 @@ already inside them.
 | Field | Value |
 | --- | --- |
 | App name (30 chars max) | `ScratchWise` (11) — if taken, use `ScratchWise: Scratch-Off Odds` (29). Renamed from "Reachable" on 2026-11-18 |
-| Subtitle (30 chars max) | `What a ticket really returns` (28) |
+| Subtitle (30 chars max) | `Compare Texas scratch-offs` (26) |
 | Bundle ID | `com.madhuvashist.reachable` (set 2026-11-16). Previously: `com.reachable.app` in `ios/project.yml` is a placeholder — register your own (e.g. `com.madhuvashist.reachable`) under developer.apple.com → Certificates → Identifiers, update `project.yml`, rerun `xcodegen generate`. |
 | Primary category | Reference |
 | Secondary category | Finance |
@@ -17,21 +17,26 @@ already inside them.
 
 ## Promotional text (170 chars max — editable without a new build)
 
-> Every Texas scratch-off, ranked by what a normal player can actually win
-> back — computed from the state's own published prize data, refreshed from
-> the official claim counts.
+> Not all scratch-offs pay back the same. See which Texas tickets return the
+> most for your money before you buy, using the lottery's own published data.
 
-(168 characters)
+(150 characters)
 
 ## Description (4,000 chars max)
 
-> A scratch ticket advertises a return. Most of that number is jackpot money
-> you will never see.
+> Not all scratch-offs pay back the same. Two $5 tickets on the same shelf
+> can differ by 10 cents on every dollar. ScratchWise shows which Texas
+> tickets give the most back, before you buy.
 >
-> ScratchWise splits every Texas scratch-off's return into what a normal
-> player can actually reach and what is locked in a handful of top prizes,
-> then ranks all the games by what remains today — not what was printed at
-> launch.
+> Pick the price you play and compare every game at that price, side by
+> side. ScratchWise is an educational tool: it does not sell tickets and it
+> cannot make you win. It shows what each game really pays back.
+>
+> HOW IT WORKS
+> Every ticket advertises a return, but much of that number is jackpot money
+> almost nobody wins. ScratchWise separates the prizes you could
+> realistically hit from the ones locked in a handful of top prizes, then
+> ranks the games by what is left today, not what was printed at launch.
 >
 > Texas publishes four facts for every scratch game: how many tickets were
 > printed, every prize level, how many of each were printed, and how many
@@ -49,16 +54,16 @@ already inside them.
 >   every top prize is already gone
 >
 > MAKE IT YOURS
-> — Slide the reach ceiling ($100 to no limit) and watch which games hold
->   their value and which collapse
+> — Set the biggest prize you think you could realistically win ($100 to
+>   no limit) and watch which games hold their value and which collapse
 > — Sort by most returned, best jackpot odds, or ticket price
 > — Filter by ticket price, hide closing games, or view everything after
 >   federal tax
 >
 > STRAIGHT WITH YOU
-> Structural figures — advertised return, tail, jackpot dependency — are
-> exact. Anything describing what is left today rests on an estimate of
-> unsold tickets, and the app says so wherever it applies. The methodology
+> Figures that come from the printed prize structure are exact. Anything
+> describing what is left today rests on an estimate of unsold tickets, and
+> the app says so wherever it applies. The methodology
 > is one tap away and written in plain English, including what the numbers
 > cannot tell you.
 >
@@ -69,7 +74,7 @@ already inside them.
 >
 > An honest note: no scratch game has positive expected value, and none can.
 > The best ticket in Texas still returns about 76 cents on the dollar before
-> tax. ScratchWise exists to make the cost legible, not to recommend a
+> tax. ScratchWise exists to make the cost clear, not to recommend a
 > purchase. If you play, know exactly what you are buying.
 >
 > Not affiliated with or endorsed by the Texas Lottery or the Texas
@@ -135,20 +140,18 @@ for review smoothness.
 
 ## Screenshots
 
-The five in `appstore/screenshots/` are 1290 × 2796 — an accepted size for
-the required 6.9-inch iPhone slot. Upload in this order:
+The five in `appstore/screenshots/` are 1320 × 2868, the 6.9-inch iPhone
+size. Each has a headline above the screen. Upload in this order:
 
-1. `01-list.png` — the ranked list
-2. `02-detail.png` — prize ladder with live odds
-3. `03-ceiling.png` — the reach slider at $500
-4. `04-aftertax.png` — the after-tax view
-5. `05-method.png` — the methodology sheet
+1. `01-list.png` — "Compare every Texas scratch-off"
+2. `02-detail.png` — "See the real odds, prize by prize"
+3. `03-ceiling.png` — "Set the biggest prize you could really win"
+4. `04-aftertax.png` — "See what you keep after tax"
+5. `05-method.png` — "Know how the numbers are made"
 
-They were rendered from the web build, which shares its layout, data, and
-palette with the native app. After your first successful Xcode build, if
-you'd like pixel-native versions instead: run the app in the iPhone 16 Pro
-Max simulator and press ⌘S on each screen — but review generally proceeds
-fine with these.
+The uncaptioned simulator captures are in `appstore/screenshots/raw/`.
+`python3 lottery/caption_screenshots.py` (needs `pip install pillow`)
+rebuilds the captioned set from them; the captions are in that script.
 
 ## Export compliance
 

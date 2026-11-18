@@ -114,6 +114,12 @@ struct ContentView: View {
 
     private var controls: some View {
         VStack(alignment: .leading, spacing: 10) {
+            Text("See how much of each ticket's price comes back in prizes. Tap a price to compare the tickets you'd actually buy.")
+                .font(.system(size: 14))
+                .foregroundStyle(Theme.ink2)
+                .fixedSize(horizontal: false, vertical: true)
+                .padding(.bottom, 2)
+
             HStack(spacing: 11) {
                 Text("REACH")
                     .font(.system(size: 11, weight: .semibold))

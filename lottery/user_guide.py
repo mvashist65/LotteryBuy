@@ -8,8 +8,8 @@ a typeset PDF by hand is not worth it:
     python3 lottery/user_guide.py
 
 It is not part of refresh.py. Rerun it when the app's name, controls, tax
-bands or disclaimers change, or when appstore/screenshots/01-list.png is
-retaken, since page one embeds that screenshot.
+bands or disclaimers change, or when appstore/screenshots/raw/01-list.png
+is retaken, since page one embeds that screenshot.
 """
 
 import io
@@ -29,7 +29,7 @@ CONTACT = "madhu.vashist@gmail.com"
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT = os.path.join(ROOT, "appstore", "USER_GUIDE.pdf")
-SHOT = os.path.join(ROOT, "appstore", "screenshots", "01-list.png")
+SHOT = os.path.join(ROOT, "appstore", "screenshots", "raw", "01-list.png")
 
 INK = Color(0.075, 0.110, 0.149)
 INK2 = Color(0.290, 0.333, 0.376)
@@ -46,11 +46,14 @@ LABEL = ParagraphStyle("label", fontName="Helvetica-Bold", fontSize=8.5, leading
 TITLE = ParagraphStyle("title", fontName="Helvetica-Bold", fontSize=27, leading=32,
                        textColor=INK, spaceBefore=6)
 SUB = ParagraphStyle("sub", fontName="Helvetica", fontSize=11.5, leading=16,
-                     textColor=INK3, spaceAfter=18)
+                     textColor=INK3, spaceAfter=14)
 H2 = ParagraphStyle("h2", fontName="Helvetica-Bold", fontSize=14.5, leading=19,
                     textColor=INK, spaceBefore=16, spaceAfter=7, keepWithNext=1)
 BODY = ParagraphStyle("body", fontName="Helvetica", fontSize=10.5, leading=15.5,
                       textColor=INK2, spaceAfter=8, alignment=TA_LEFT)
+# The home-screen column beside the screenshot: slightly tighter so the
+# section stays on page one.
+SIDE = ParagraphStyle("side", parent=BODY, fontSize=10, leading=14.2, spaceAfter=6)
 SMALL = ParagraphStyle("small", parent=BODY, fontSize=9.5, leading=14, textColor=INK3)
 
 
@@ -101,21 +104,22 @@ def story():
         p("<b>The hero card</b> at the top is the current best answer to “which "
           "ticket?” for the sort you have chosen. It shows the three numbers that "
           "matter: how much comes back, what you lose per $100 played, and the ticket "
-          "price."),
+          "price.", SIDE),
         p("<b>Each game card</b> shows its rank, price and name, then a bar: the green "
           "segment is the return you can reach, the pale segment is the tail (return "
           "locked in giant prizes), and the grey remainder is money that never comes "
-          "back."),
+          "back.", SIDE),
         p("<b>Tags</b> appear on some cards. <i>Big prizes surviving</i> means rare "
           "prizes are being claimed more slowly than the game is selling. <i>Closing "
           "— still sold</i> marks a game Texas is winding down. <i>Top prizes "
           "gone</i> means every top prize has been claimed. <i>On sale</i> with a date "
-          "marks a game that has not reached stores yet."),
+          "marks a game that has not reached stores yet.", SIDE),
         p("<b>The date in the corner</b> is how fresh the claim counts are. Pull down on "
           "the list to refresh straight from the Texas Lottery's daily export; "
           "“LIVE” appears when today's counts loaded. If the counts are seven "
-          "or more days old, the app says so."),
-        p("<b>Find a ticket</b> at the bottom searches games by name."),
+          "or more days old, the app says so.", SIDE),
+        p("<b>Tap a price pill</b> to compare only the tickets you would actually buy. "
+          "<b>Find a ticket</b> at the bottom searches games by name.", SIDE),
     ]
     table = Table([[left, screenshot(shot_w)]], colWidths=[WIDTH - shot_w - 28, shot_w + 28])
     table.setStyle(TableStyle([

@@ -211,6 +211,7 @@ button{background:none;border:0;padding:0;cursor:pointer}
 }
 .top-row{display:flex;align-items:center;gap:10px;min-height:34px}
 .brand{font-size:17px;font-weight:700;letter-spacing:-.02em;flex:1 1 auto}
+.intro{margin:10px 14px 2px;font-size:14px;line-height:1.4;color:var(--ink2)}
 .asof{font-size:11px;color:var(--ink-3)}
 .iconbtn{
   width:38px;height:38px;flex:none;border-radius:50%;
@@ -385,6 +386,8 @@ tr.gone td{color:var(--ink-3)}
     <p><b>Add to Home Screen</b> from the Share menu &mdash; runs full screen and works with no signal.</p>
     <button id="dismissInstall" aria-label="Dismiss">&times;</button>
   </div>
+
+  <p class="intro">See how much of each ticket&rsquo;s price comes back in prizes. Tap a price to compare the tickets you&rsquo;d actually buy.</p>
 
   <div id="hero"></div>
   <div class="count" id="count"></div>

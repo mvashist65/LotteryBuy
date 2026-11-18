@@ -58,6 +58,10 @@ requests from GitHub's servers. Until then, the PWA is updated by dragging
   "Reachable"). Only the user-facing name changed. The Xcode project, target,
   scheme, bundle ID and the term "reachable return" keep the old word on
   purpose. The app's purpose is educational, for people who buy scratch-offs.
+- **The pitch is "more back for your money", never "better chance of
+  winning"** (2026-11-18). The app ranks by money returned; win odds barely
+  differ between games at one price. The listing and the intro line on the
+  first screen say so in plain words, with no "reach ceiling" or "tail".
 - **Staleness warning** shows on every build once the data is 7+ days old.
 - **No Google Fonts**; system fonts only. The web app makes no outside requests.
 - **Tax model**: 0% below $2,000 (the 2026 federal W-2G reporting
@@ -85,9 +89,11 @@ requests from GitHub's servers. Until then, the PWA is updated by dragging
 Done:
 - App compiles, 12/12 tests pass.
 - Signing team set; bundle ID chosen; encryption key set.
-- Five 6.9-inch screenshots (1320 × 2868) taken from the iPhone 18 Pro Max
-  simulator: `appstore/screenshots/01-list.png` to `05-method.png`
-  (list, game detail, slider at $500, after-tax, methodology).
+- Five 6.9-inch screenshots (1320 × 2868), each with a headline:
+  `appstore/screenshots/01-list.png` to `05-method.png` (list, game detail,
+  slider at $500, after-tax, methodology). The raw iPhone 18 Pro Max
+  simulator captures are in `appstore/screenshots/raw/`, and
+  `lottery/caption_screenshots.py` (needs Pillow) adds the headlines.
 - Listing text, keywords, review notes: `appstore/APP_STORE_LISTING.md`.
 - Madhu confirmed the paid Apple Developer Program membership.
 
