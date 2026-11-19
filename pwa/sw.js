@@ -1,6 +1,6 @@
 /* Cache-first: the whole app and its data are in index.html, so once it is
    cached the app works with no signal at all. Bump CACHE on every deploy. */
-const CACHE = 'reachable-11-17-2026-a4f835e8';
+const CACHE = 'reachable-11-18-2026-9aa69d5e';
 const ASSETS = ['./', './index.html', './manifest.json',
                 './icon-192.png', './icon-512.png'];
 
