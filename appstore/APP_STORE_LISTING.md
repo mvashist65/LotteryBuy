@@ -87,12 +87,16 @@ already inside them.
 (91 characters. Don't repeat words from the app name/subtitle — Apple
 indexes those for free.)
 
-## URLs (both required)
+## URLs (support and privacy are required; marketing is optional)
 
 | Field | Value |
 | --- | --- |
 | Support URL | `https://YOUR-SITE.netlify.app/support.html` |
 | Privacy Policy URL | `https://YOUR-SITE.netlify.app/privacy.html` |
+| Marketing URL | `https://YOUR-SITE.netlify.app/about.html` |
+
+`about.html` is the page that explains what the app is for, in plain words,
+with two screenshots. All three pages are in `pwa/` and link to each other.
 
 Both pages are now in the `pwa/` folder — re-drop the folder on Netlify (or
 redeploy however you hosted it) and substitute your actual site name. Tip:

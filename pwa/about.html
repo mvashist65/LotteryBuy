@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ScratchWise — Compare Texas scratch-offs</title>
+<meta name="description" content="ScratchWise shows which Texas scratch-off tickets give the most back for your money, using the Texas Lottery's own published data. Free, no account, no tracking.">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-180.png">
+<style>
+  :root{--paper:#F5F5F1;--card:#FFFFFF;--ink:#131C26;--ink2:#4A5560;--ink3:#78828C;--pine:#2E6B5E;--pinedk:#1E4A41;--gold:#E0A93B;--rule:#DCDDD7;--warn:#9A5B14;--warnbg:#F4E8D6}
+  @media (prefers-color-scheme:dark){:root{--paper:#10151A;--card:#171E25;--ink:#E6E8E4;--ink2:#A3ACB4;--ink3:#79838C;--pine:#57AE95;--rule:#283038;--warn:#D69A4E;--warnbg:#33281A}}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--paper);color:var(--ink2);font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+  a{color:var(--pine)}
+  nav{max-width:880px;margin:0 auto;padding:16px 20px;display:flex;gap:6px 16px;flex-wrap:wrap;align-items:center;font-size:14px}
+  nav .brand{display:flex;align-items:center;gap:9px;color:var(--ink);font-weight:700;font-size:16px;text-decoration:none;margin-right:auto}
+  nav .brand img{width:30px;height:30px;border-radius:7px}
+  nav a{text-decoration:none}
+  .hero{background:var(--pinedk);color:#F5F5F1}
+  .hero-in{max-width:880px;margin:0 auto;padding:48px 20px 0;display:flex;gap:40px;align-items:flex-end;flex-wrap:wrap}
+  .hero-text{flex:1 1 340px;padding-bottom:48px}
+  .hero h1{font-size:38px;line-height:1.15;margin:0 0 14px;letter-spacing:-.02em;text-wrap:balance}
+  .hero p{color:#B0C9C1;font-size:18px;margin:0 0 26px;max-width:30em}
+  .btn{display:inline-block;background:var(--gold);color:#2A1E05;font-weight:700;text-decoration:none;padding:12px 22px;border-radius:999px}
+  .hero small{display:block;margin-top:14px;color:#B0C9C1;font-size:13px}
+  .hero-shot{flex:0 0 250px;margin:0 auto}
+  .hero-shot img{display:block;width:250px;border-radius:26px 26px 0 0}
+  main{max-width:880px;margin:0 auto;padding:8px 20px 60px}
+  h2{color:var(--ink);font-size:23px;line-height:1.25;margin:44px 0 12px;letter-spacing:-.01em}
+  p{margin:0 0 14px;max-width:42em}
+  .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px;margin:18px 0 6px}
+  .card{background:var(--card);border:1px solid var(--rule);border-radius:14px;padding:18px}
+  .card b{display:block;color:var(--ink);font-size:16.5px;margin-bottom:5px}
+  .card p{margin:0;font-size:15px}
+  .step{color:var(--pine);font-weight:700;font-size:13px;letter-spacing:.06em;text-transform:uppercase;margin-bottom:4px;display:block}
+  .split{display:flex;gap:32px;align-items:flex-start;flex-wrap:wrap}
+  .split > div{flex:1 1 320px}
+  .split img{flex:0 0 220px;width:220px;border-radius:22px;border:1px solid var(--rule)}
+  ul{margin:0 0 14px;padding-left:20px;max-width:42em}
+  li{margin-bottom:7px}
+  .note{background:var(--warnbg);color:var(--warn);border-left:2px solid var(--warn);padding:14px 16px;font-size:15px;margin:22px 0;max-width:42em}
+  .rule{border:none;border-top:1px solid var(--rule);margin:40px 0 20px}
+  .foot{font-size:12.5px;color:var(--ink3)}
+  @media (max-width:600px){.hero h1{font-size:30px}.hero-in{padding-top:32px}.hero-text{padding-bottom:28px}}
+</style>
+</head>
+<body>
+
+<nav>
+  <a class="brand" href="about.html"><img src="icon-192.png" alt="">ScratchWise</a>
+  <a href="index.html">Open the app</a>
+  <a href="support.html">Support</a>
+  <a href="privacy.html">Privacy</a>
+</nav>
+
+<header class="hero">
+  <div class="hero-in">
+    <div class="hero-text">
+      <h1>Not all scratch-offs pay back the same.</h1>
+      <p>ScratchWise compares every Texas scratch-off and shows which ones
+      give the most back for your money, before you buy.</p>
+      <a class="btn" href="index.html">Try it in your browser</a>
+      <small>Free. No account, no ads, no tracking. Coming to the App Store for iPhone.</small>
+    </div>
+    <div class="hero-shot"><img src="screen-list.jpg" alt="The ScratchWise list of Texas scratch-off games, ranked by how much of the ticket price comes back in prizes"></div>
+  </div>
+</header>
+
+<main>
+
+  <h2>What it is for</h2>
+  <p>You are at the counter with $5. There are about twenty different $5
+  scratch-offs behind the glass, and they all look like a fair bet. They are
+  not equal: on the lottery's own numbers, two $5 tickets on the same shelf
+  can differ by around 10 cents on every dollar you spend.</p>
+  <p>ScratchWise does the arithmetic for every game on sale in Texas and
+  lines them up, so you can see the difference instead of guessing.</p>
+
+  <h2>How you use it</h2>
+  <div class="cards">
+    <div class="card"><span class="step">Step 1</span><b>Tap the price you play</b>
+      <p>$1, $5, $20, whatever you normally buy. The list narrows to tickets at that price.</p></div>
+    <div class="card"><span class="step">Step 2</span><b>Read the top of the list</b>
+      <p>Games are ranked by how much of the ticket price comes back in prizes. Each one shows what you lose per $100 played.</p></div>
+    <div class="card"><span class="step">Step 3</span><b>Tap a game for the detail</b>
+      <p>See every prize, how many of each are left, and the odds of hitting one today.</p></div>
+  </div>
+
+  <h2>What makes it different from the odds on the ticket</h2>
+  <div class="split">
+    <div>
+      <p>The return printed for a scratch-off counts every prize, including
+      the jackpots. Almost nobody wins those, so for an ordinary player much
+      of that advertised number is money they will never see.</p>
+      <ul>
+        <li><b style="color:var(--ink)">It leaves out prizes you won't realistically win.</b>
+        A slider sets the biggest prize you think you could hit, from $100 up
+        to no limit. Bigger prizes stop counting, and the ranking changes to match.</li>
+        <li><b style="color:var(--ink)">It uses what is left today.</b> Prizes get claimed
+        every day. A game that started with great prizes may have few left;
+        the app counts what remains, not what was printed.</li>
+        <li><b style="color:var(--ink)">It flags games worth a second look.</b> Tags show
+        when a game's top prizes are all gone, when Texas is closing a game
+        but still selling it, and when big prizes are holding up well.</li>
+        <li><b style="color:var(--ink)">It can show the result after tax.</b> One tap applies
+        federal tax to the larger prizes.</li>
+      </ul>
+    </div>
+    <img src="screen-detail.jpg" alt="A game's detail sheet in ScratchWise, listing each prize, how many are left, and the odds of each">
+  </div>
+
+  <h2>What it will not do</h2>
+  <ul>
+    <li><b style="color:var(--ink)">It will not make you win.</b> The chance of winning
+    anything is nearly the same for most tickets at one price. What differs is
+    how much money comes back on average, and that is what ScratchWise ranks.</li>
+    <li><b style="color:var(--ink)">It does not recommend playing.</b> Every scratch-off
+    returns less than it costs. The best ticket in Texas pays back about 76
+    cents on the dollar before tax.</li>
+    <li><b style="color:var(--ink)">It does not sell tickets</b> or take payments, and it
+    has nothing to do with drawings such as Powerball or Lotto Texas.</li>
+  </ul>
+  <p>ScratchWise is an educational tool. It exists so that if you do play,
+  you know what you are buying.</p>
+
+  <h2>Where the numbers come from</h2>
+  <p>Everything is calculated from data the Texas Lottery publishes for
+  every scratch-off: how many tickets were printed, every prize level, and
+  how many prizes have been claimed so far. The app downloads the latest
+  claim counts directly from the lottery's website.</p>
+  <p>One number is an estimate. Texas does not publish how many tickets have
+  been sold, so the app works that out from the share of prizes claimed, and
+  it labels every figure that depends on it. The full method is inside the
+  app, behind the round <b style="color:var(--ink)">i</b> button.</p>
+
+  <h2>Private by design</h2>
+  <p>There is no account and no sign-up. The app has no ads and no tracking,
+  and it collects nothing about you. It works without a signal once it has
+  loaded. The <a href="privacy.html">privacy policy</a> is five short paragraphs.</p>
+
+  <div class="note">18 or older to play in Texas. If you or someone you know
+  has a gambling problem, help is available: call or text 1-800-GAMBLER, any time.</div>
+
+  <p><a class="btn" href="index.html">Open ScratchWise</a></p>
+
+  <hr class="rule">
+  <p class="foot">Questions or corrections: see <a href="support.html">Support</a>.
+  ScratchWise is not affiliated with or endorsed by the Texas Lottery or the
+  Texas Department of Licensing and Regulation, which runs it. Lottery data is
+  drawn from the Texas Lottery's published public records.</p>
+</main>
+</body>
+</html>
