@@ -36,6 +36,12 @@ needs `pip install reportlab pillow` (the only third-party packages here). It
 is not part of `refresh.py`; rerun it when the app's name, controls, tax
 bands or disclaimers change, or when `01-list.png` is retaken.
 
+`stackhawk.yml` configures HawkScan (StackHawk), a security scanner. It
+scans a local copy of the site, never the live github.io address: run
+`python3 -m http.server 8080 --directory pwa`, then `hawk scan`. The API key
+is in `~/.hawk/hawk.properties`, outside the project. The findings that
+remain are server headers GitHub Pages does not let a site set.
+
 `refresh.py` refuses to render if fewer than 50 games parse, so a site
 change fails loudly. In Xcode: ⌘U runs the 12 tests (they passed on
 2026-11-16 on the iPhone 17 and iPhone 18 Pro Max simulators).
@@ -63,6 +69,13 @@ refresh.yml`. Netlify is no longer needed.
   winning"** (2026-11-18). The app ranks by money returned; win odds barely
   differ between games at one price. The listing and the intro line on the
   first screen say so in plain words, with no "reach ceiling" or "tail".
+- **Content Security Policy on the site** (2026-11-27). Every page in `pwa/`
+  carries a `<meta>` policy. The three hand-written pages allow no scripts.
+  The web app allows only its own inline script, named by a SHA-256 hash that
+  `lottery/phone.py` recomputes on each build; the page declares
+  `<meta charset="utf-8">` because the hash depends on it. A new inline
+  script, an external file or a `fetch()` will be blocked until the policy
+  in `phone.py` allows it. `dashboard.html` has no policy.
 - **Staleness warning** shows on every build once the data is 7+ days old.
 - **No Google Fonts**; system fonts only. The web app makes no outside requests.
 - **Tax model**: 0% below $2,000 (the 2026 federal W-2G reporting

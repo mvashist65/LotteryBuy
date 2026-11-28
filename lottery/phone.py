@@ -18,9 +18,11 @@ Outputs:
   pwa/sw.js
 """
 
+import base64
 import hashlib
 import json
 import os
+import re
 import shutil
 import sys
 
@@ -87,6 +89,31 @@ self.addEventListener('fetch', e => {
 """
 
 
+def _with_csp(html, extra):
+    """Fill in the page's Content Security Policy.
+
+    The page is one inline script plus inline styles, and loads nothing from
+    anywhere else. The policy says exactly that: only this script may run,
+    named by its SHA-256 hash, so anything injected into the page is refused.
+    The hash covers the embedded data, so it is recomputed on every build.
+    The page must declare <meta charset="utf-8">: a browser hashes the script
+    as it decoded it, and without the declaration a server that sends no
+    charset makes it guess another encoding, so the hash would not match.
+    A <meta> policy cannot set frame-ancestors; that needs a server header,
+    which GitHub Pages does not offer.
+    """
+    scripts = re.findall(r"<script>(.*?)</script>", html, re.S)
+    assert len(scripts) == 1, "expected exactly one inline script"
+    digest = base64.b64encode(hashlib.sha256(scripts[0].encode("utf-8")).digest()).decode()
+    policy = (
+        "default-src 'none'; script-src 'sha256-%s'; style-src 'unsafe-inline'; "
+        "img-src 'self' data:; %s; base-uri 'none'; form-action 'none'" % (digest, extra)
+    )
+    return html.replace(
+        "__CSP__", '<meta http-equiv="Content-Security-Policy" content="%s">' % policy
+    )
+
+
 def build():
     result = analyse(load_latest())
     data = json.dumps(payload(result), separators=(",", ":"))
@@ -101,6 +128,8 @@ def build():
         + '">',
     ).replace("__SW_REGISTER__", "")
 
+    single = _with_csp(single, "manifest-src data:")
+
     out = os.path.join(ROOT, "iphone.html")
     _write(out, single)
 
@@ -113,6 +142,7 @@ def build():
         "if ('serviceWorker' in navigator) "
         "addEventListener('load', () => navigator.serviceWorker.register('sw.js'));",
     )
+    hosted = _with_csp(hosted, "manifest-src 'self'; worker-src 'self'")
     _write(os.path.join(PWA, "index.html"), hosted)
     _write(os.path.join(PWA, "manifest.json"), json.dumps(MANIFEST, indent=2))
     _write(
@@ -146,7 +176,9 @@ def _write(path, text):
         f.write(text)
 
 
-TEMPLATE = r"""<title>ScratchWise</title>
+TEMPLATE = r"""<meta charset="utf-8">
+<title>ScratchWise</title>
+__CSP__
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,maximum-scale=5">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">

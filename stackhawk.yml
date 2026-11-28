@@ -1,0 +1,40 @@
+# HawkScan (StackHawk) configuration for the ScratchWise website.
+#
+# What is scanned: the static site in pwa/ - the web app (index.html) and the
+# About, Support and Privacy pages. There is no backend, API, login or form,
+# so there is no OpenAPI spec and no authentication block.
+#
+# The scan targets a LOCAL copy of the site, not the live GitHub Pages
+# address: an active scan sends attack-style requests, and github.io is
+# GitHub's server, not ours. Serve pwa/ locally first, then scan:
+#
+#   python3 -m http.server 8080 --directory pwa
+#   hawk scan
+#
+# The application ID is an identifier, not a secret. The API key is the
+# secret; it lives in ~/.hawk/hawk.properties and must never be committed.
+app:
+  applicationId: ${APP_ID:f29e2106-8397-4e80-914a-617cc472d723}
+  env: ${APP_ENV:Development}
+  host: ${APP_HOST:http://localhost:8080}
+
+hawk:
+  spider:
+    base: true
+    # index.html draws its whole list with JavaScript, so the plain crawler
+    # alone would see an empty page.
+    ajax: true
+    seedPaths:
+      - /about.html
+      - /support.html
+      - /privacy.html
+
+tags:
+  - name: _STACKHAWK_AGENT
+    value: ${HAWK_AGENT:none}
+  - name: git_origin
+    value: mvashist65/lotterybuy
+  - name: _STACKHAWK_GIT_COMMIT_SHA
+    value: ${COMMIT_SHA:none}
+  - name: _STACKHAWK_GIT_BRANCH
+    value: ${BRANCH_NAME:none}
