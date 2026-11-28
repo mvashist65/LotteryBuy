@@ -91,17 +91,17 @@ indexes those for free.)
 
 | Field | Value |
 | --- | --- |
-| Support URL | `https://YOUR-SITE.netlify.app/support.html` |
-| Privacy Policy URL | `https://YOUR-SITE.netlify.app/privacy.html` |
-| Marketing URL | `https://YOUR-SITE.netlify.app/about.html` |
+| Support URL | `https://mvashist65.github.io/LotteryBuy/support.html` |
+| Privacy Policy URL | `https://mvashist65.github.io/LotteryBuy/privacy.html` |
+| Marketing URL | `https://mvashist65.github.io/LotteryBuy/about.html` |
 
 `about.html` is the page that explains what the app is for, in plain words,
 with two screenshots. All three pages are in `pwa/` and link to each other.
 
-Both pages are now in the `pwa/` folder — re-drop the folder on Netlify (or
-redeploy however you hosted it) and substitute your actual site name. Tip:
-in Netlify → Site settings you can rename the random site to something like
-`reachable-return.netlify.app` first.
+The site is GitHub Pages, published from `pwa/` by the daily workflow
+(live since 2026-11-27). Editing a page in `pwa/` and pushing is not enough
+by itself: the site updates on the next workflow run, daily or started by
+hand from the Actions tab.
 
 ## Privacy nutrition label (App Store Connect → App Privacy)
 
