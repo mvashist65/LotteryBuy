@@ -15,6 +15,7 @@ permissions:
   contents: write
   pages: write
   id-token: write
+  actions: read   # deploy-pages lists this run's artifacts to find the site
 
 concurrency:
   group: refresh
