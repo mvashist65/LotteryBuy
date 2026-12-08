@@ -82,9 +82,9 @@
   2783,
   2784
  ],
- "collected_at": "2026-12-06T21:17:05.683440+00:00",
+ "collected_at": "2026-12-08T02:59:07.426438+00:00",
  "prizes_claimed_as_of": null,
- "csv_as_of": "12/05/2026",
+ "csv_as_of": "12/06/2026",
  "game_count": 80,
  "unparsed": [],
  "missing_pages": [],
@@ -170,32 +170,32 @@
     {
      "amount": 500,
      "printed": 343,
-     "claimed": 69
+     "claimed": 72
     },
     {
      "amount": 100,
      "printed": 17294,
-     "claimed": 3078
+     "claimed": 3185
     },
     {
      "amount": 50,
      "printed": 68508,
-     "claimed": 11892
+     "claimed": 12339
     },
     {
      "amount": 20,
      "printed": 137016,
-     "claimed": 23429
+     "claimed": 24359
     },
     {
      "amount": 10,
      "printed": 616636,
-     "claimed": 103255
+     "claimed": 107214
     },
     {
      "amount": 5,
      "printed": 547936,
-     "claimed": 87433
+     "claimed": 90899
     }
    ],
    "source_url": "https://www.texaslottery.com/export/sites/lottery/Games/Scratch_Offs/details.html_252698524.html",
@@ -224,42 +224,42 @@
     {
      "amount": 300,
      "printed": 1679,
-     "claimed": 159
+     "claimed": 167
     },
     {
      "amount": 100,
      "printed": 3460,
-     "claimed": 325
+     "claimed": 343
     },
     {
      "amount": 60,
      "printed": 27446,
-     "claimed": 2520
+     "claimed": 2671
     },
     {
      "amount": 20,
      "printed": 90800,
-     "claimed": 8222
+     "claimed": 8694
     },
     {
      "amount": 15,
      "printed": 72655,
-     "claimed": 6661
+     "claimed": 7057
     },
     {
      "amount": 10,
      "printed": 145238,
-     "claimed": 13062
+     "claimed": 13753
     },
     {
      "amount": 5,
      "printed": 580979,
-     "claimed": 50725
+     "claimed": 53593
     },
     {
      "amount": 2,
      "printed": 944203,
-     "claimed": 78225
+     "claimed": 82637
     }
    ],
    "source_url": "https://www.texaslottery.com/export/sites/lottery/Games/Scratch_Offs/details.html_252698525.html",
@@ -293,27 +293,27 @@
     {
      "amount": 500,
      "printed": 5110,
-     "claimed": 687
+     "claimed": 700
     },
     {
      "amount": 200,
      "printed": 75318,
-     "claimed": 10146
+     "claimed": 10331
     },
     {
      "amount": 100,
      "printed": 367170,
-     "claimed": 50561
+     "claimed": 51521
     },
     {
      "amount": 40,
      "printed": 489415,
-     "claimed": 65424
+     "claimed": 66570
     },
     {
      "amount": 20,
      "printed": 672882,
-     "claimed": 89309
+     "claimed": 90992
     }
    ],
    "source_url": "https://www.texaslottery.com/export/sites/lottery/Games/Scratch_Offs/details.html_252698526.html",
@@ -347,37 +347,37 @@
     {
      "amount": 500,
      "printed": 1908,
-     "claimed": 537
+     "claimed": 553
     },
     {
      "amount": 200,
      "printed": 13239,
-     "claimed": 3762
+     "claimed": 3862
     },
     {
      "amount": 100,
      "printed": 79543,
-     "claimed": 22932
+     "claimed": 23471
     },
     {
      "amount": 50,
      "printed": 112282,
-     "claimed": 32328
+     "claimed": 33073
     },
     {
      "amount": 25,
      "printed": 269544,
-     "claimed": 76664
+     "claimed": 78456
     },
     {
      "amount": 20,
      "printed": 381940,
-     "claimed": 108533
+     "claimed": 111047
     },
     {
      "amount": 10,
      "printed": 583425,
-     "claimed": 162654
+     "claimed": 166420
     }
    ],
    "source_url": "https://www.texaslottery.com/export/sites/lottery/Games/Scratch_Offs/details.html_252698527.html",
@@ -406,42 +406,42 @@
     {
      "amount": 500,
      "printed": 878,
-     "claimed": 276
+     "claimed": 282
     },
     {
      "amount": 250,
      "printed": 1318,
-     "claimed": 435
+     "claimed": 448
     },
     {
      "amount": 100,
      "printed": 17023,
-     "claimed": 5522
+     "claimed": 5631
     },
     {
      "amount": 50,
      "printed": 68917,
-     "claimed": 22534
+     "claimed": 23075
     },
     {
      "amount": 25,
      "printed": 132322,
-     "claimed": 42622
+     "claimed": 43648
     },
     {
      "amount": 20,
      "printed": 132499,
-     "claimed": 42604
+     "claimed": 43558
     },
     {
      "amount": 10,
      "printed": 496255,
-     "claimed": 156375
+     "claimed": 160013
     },
     {
      "amount": 5,
      "printed": 744171,
-     "claimed": 227535
+     "claimed": 232848
     }
    ],
    "source_url": "https://www.texaslottery.com/export/sites/lottery/Games/Scratch_Offs/details.html_252698528.html",
@@ -465,47 +465,47 @@
     {
      "amount": 100,
      "printed": 2246,
-     "claimed": 690
+     "claimed": 702
     },
     {
      "amount": 50,
      "printed": 756,
-     "claimed": 224
+     "claimed": 228
     },
     {
      "amount": 40,
      "printed": 2745,
-     "claimed": 806
+     "claimed": 829
     },
     {
      "amount": 20,
      "printed": 39577,
-     "claimed": 11649
+     "claimed": 12022
     },
     {
      "amount": 10,
      "printed": 69190,
-     "claimed": 20176
+     "claimed": 20776
     },
     {
      "amount": 5,
      "printed": 79100,
-     "claimed": 22289
+     "claimed": 22978
     },
     {
      "amount": 4,
      "printed": 247168,
-     "claimed": 68723
+     "claimed": 70854
     },
     {
      "amount": 2,
      "printed": 533342,
-     "claimed": 144145
+     "claimed": 148556
     },
     {
      "amount": 1,
      "printed": 1008194,
-     "claimed": 261573
+     "claimed": 269729
     }
    ],
    "source_url": "https://www.texaslottery.com/export/sites/lottery/Games/Scratch_Offs/details.html_252698550.html",
@@ -534,42 +534,42 @@
     {
      "amount": 100,
      "printed": 2009,
-     "claimed": 677
+     "claimed": 689
     },
     {
      "amount": 50,
      "printed": 5019,
-     "claimed": 1625
+     "claimed": 1643
     },
     {
      "amount": 30,
      "printed": 7470,
-     "claimed": 2518
+     "claimed": 2554
     },
     {
      "amount": 20,
      "printed": 31989,
-     "claimed": 10414
+     "claimed": 10578
     },
     {
      "amount": 10,
      "printed": 71985,
-     "claimed": 23049
+     "claimed": 23404
     },
     {
      "amount": 5,
      "printed": 223971,
-     "claimed": 68630
+     "claimed": 69592
     },
     {
      "amount": 4,
      "printed": 231725,
-     "claimed": 71112
+     "claimed": 72144
     },
     {
      "amount": 2,
      "printed": 408043,
-     "claimed": 121410
+     "claimed": 123213
     }
    ],
    "source_url": "https://www.texaslottery.com/export/sites/lottery/Games/Scratch_Offs/details.html_252698553.html",
@@ -603,32 +603,32 @@
     {
      "amount": 100,
      "printed": 14345,
-     "claimed": 6859
+     "claimed": 6936
     },
     {
      "amount": 50,
      "printed": 67840,
-     "claimed": 33122
+     "claimed": 33545
     },
     {
      "amount": 25,
      "printed": 135680,
-     "claimed": 65781
+     "claimed": 66643
     },
     {
      "amount": 15,
      "printed": 192234,
-     "claimed": 91995
+     "claimed": 93191
     },
     {
      "amount": 10,
      "printed": 293947,
-     "claimed": 139280
+     "claimed": 141072
     },
     {
      "amount": 5,
      "printed": 508582,
-     "claimed": 233950
+     "claimed": 236929
     }
    ],
    "source_url": "https://www.texaslottery.com/export/sites/lottery/Games/Scratch_Offs/details.html_252698554.html",
@@ -667,37 +667,37 @@
     {
      "amount": 500,
      "printed": 2849,
-     "claimed": 840
+     "claimed": 844
     },
     {
      "amount": 200,
      "printed": 27075,
-     "claimed": 7595
+     "claimed": 7649
     },
     {
      "amount": 100,
      "printed": 108596,
-     "claimed": 30468
+     "claimed": 30746
     },
     {
      "amount": 50,
      "printed": 162724,
-     "claimed": 45700
+     "claimed": 46106
     },
     {
      "amount": 30,
      "printed": 366233,
-     "claimed": 102540
+     "claimed": 103411
     },
     {
      "amount": 20,
      "printed": 488242,
-     "claimed": 135321
+     "claimed": 136516
     },
     {
      "amount": 10,
      "printed": 854454,
-     "claimed": 233129
+     "claimed": 235216
     }
    ],
    "source_url": "https://www.texaslottery.com/export/sites/lottery/Games/Scratch_Offs/details.html_252698555.html",
@@ -731,32 +731,32 @@
     {
      "amount": 100,
      "printed": 20528,
-     "claimed": 11881
+     "claimed": 11958
     },
     {
      "amount": 50,
      "printed": 68420,
-     "claimed": 39519
+     "claimed": 39748
     },
     {
      "amount": 20,
      "printed": 136840,
-     "claimed": 78199
+     "claimed": 78615
     },
     {
      "amount": 15,
      "printed": 136840,
-     "claimed": 77623
+     "claimed": 78045
     },
     {
      "amount": 10,
      "printed": 376353,
-     "claimed": 211072
+     "claimed": 212282
     },
     {
      "amount": 5,
      "printed": 547274,
-     "claimed": 298443
+     "claimed": 300216
     }
    ],
    "source_url": "https://www.texaslottery.com/export/sites/lottery/Games/Scratch_Offs/details.html_252698556.html",
@@ -785,42 +785,42 @@
     {
      "amount": 100,
      "printed": 3710,
-     "claimed": 1318
+     "claimed": 1326
     },
     {
      "amount": 50,
      "printed": 11871,
-     "claimed": 4140
+     "claimed": 4160
     },
     {
      "amount": 30,
      "printed": 12444,
-     "claimed": 4342
+     "claimed": 4362
     },
     {
      "amount": 20,
      "printed": 160970,
-     "claimed": 56000
+     "claimed": 56385
     },
     {
      "amount": 10,
      "printed": 210500,
-     "claimed": 72152
+     "claimed": 72673
     },
     {
      "amount": 5,
      "printed": 396706,
-     "claimed": 132774
+     "claimed": 133713
     },
     {
      "amount": 3,
      "printed": 495056,
-     "claimed": 161281
+     "claimed": 162420
     },
     {
      "amount": 2,
      "printed": 878981,
-     "claimed": 282782
+     "claimed": 284775
     }
    ],
    "source_url": "https://www.texaslottery.com/export/sites/lottery/Games/Scratch_Offs/details.html_252698557.html",
@@ -859,32 +859,32 @@
     {
      "amount": 500,
      "printed": 38372,
-     "claimed": 11760
+     "claimed": 11831
     },
     {
      "amount": 350,
      "printed": 42572,
-     "claimed": 13035
+     "claimed": 13115
     },
     {
      "amount": 250,
      "printed": 65464,
-     "claimed": 20024
+     "claimed": 20141
     },
     {
      "amount": 150,
      "printed": 345854,
-     "claimed": 106378
+     "claimed": 107037
     },
     {
      "amount": 100,
      "printed": 403314,
-     "claimed": 123347
+     "claimed": 124105
     },
     {
      "amount": 50,
      "printed": 518611,
-     "claimed": 157728
+     "claimed": 158783
     }
    ],
    "source_url": "https://www.texaslottery.com/export/sites/lottery/Games/Scratch_Offs/details.html_252698558.html",
@@ -918,32 +918,32 @@
     {
      "amount": 500,
      "printed": 3823,
-     "claimed": 1498
+     "claimed": 1514
     },
     {
      "amount": 200,
      "printed": 62124,
-     "claimed": 24053
+     "claimed": 24233
     },
     {
      "amount": 100,
      "printed": 244479,
-     "claimed": 95271
+     "claimed": 95868
     },
     {
      "amount": 50,
      "printed": 305730,
-     "claimed": 118242
+     "claimed": 118968
     },
     {
      "amount": 40,
      "printed": 488770,
-     "claimed": 189471
+     "claimed": 190584
     },
     {
      "amount": 20,
      "printed": 672458,
-     "claimed": 258384
+     "claimed": 259921
     }
    ],
    "source_url": "https://www.texaslottery.com/export/sites/lottery/Games/Scratch_Offs/details.html_252698559.html",
@@ -977,37 +977,37 @@
     {
      "amount": 500,
      "printed": 1701,
-     "claimed": 742
+     "claimed": 743
     },
     {
      "amount": 200,
      "printed": 16196,
-     "claimed": 7391
+     "claimed": 7444
     },
     {
      "amount": 100,
      "printed": 73862,
-     "claimed": 33430
+     "claimed": 33622
     },
     {
      "amount": 50,
      "printed": 202658,
-     "claimed": 92207
+     "claimed": 92759
     },
     {
      "amount": 30,
      "printed": 446069,
-     "claimed": 201887
+     "claimed": 203096
     },
     {
      "amount": 20,
      "printed": 567753,
-     "claimed": 253897
+     "claimed": 255338
     },
     {
      "amount": 10,
      "printed": 810939,
-     "claimed": 357689
+     "claimed": 359894
     }
    ],
    "source_url": "https://www.texaslottery.com/export/sites/lottery/Games/Scratch_Offs/details.html_252698581.html",
@@ -1041,42 +1041,42 @@
     {
      "amount": 500,
      "printed": 1424,
-     "claimed": 661
+     "claimed": 664
     },
     {
      "amount": 200,
      "printed": 2912,
-     "claimed": 1375
+     "claimed": 1384
     },
     {
      "amount": 100,
      "printed": 27941,
-     "claimed": 12995
+     "claimed": 13068
     },
     {
      "amount": 50,
      "printed": 149438,
-     "claimed": 69827
+     "claimed": 70221
     },
     {
      "amount": 25,
      "printed": 149400,
-     "claimed": 69453
+     "claimed": 69832
     },
     {
      "amount": 20,
      "printed": 448352,
-     "claimed": 207674
+     "claimed": 208803
     },
     {
      "amount": 10,
      "printed": 709807,
-     "claimed": 322256
+     "claimed": 324006
     },
     {
      "amount": 5,
      "printed": 1158249,
-     "claimed": 510368
+     "claimed": 513167
     }
    ],
    "source_url": "https://www.texaslottery.com/export/sites/lottery/Games/Scratch_Offs/details.html_252698582.html",
@@ -1115,47 +1115,47 @@
     {
      "amount": 500,
      "printed": 12035,
-     "claimed": 2447
+     "claimed": 2465
     },
     {
      "amount": 250,
      "printed": 66748,
-     "claimed": 13535
+     "claimed": 13652
     },
     {
      "amount": 200,
      "printed": 185051,
-     "claimed": 37519
+     "claimed": 37837
     },
     {
      "amount": 150,
      "printed": 205886,
-     "claimed": 41843
+     "claimed": 42168
     },
     {
      "amount": 100,
      "printed": 919945,
-     "claimed": 186705
+     "claimed": 188272
     },
     {
      "amount": 50,
      "printed": 1028071,
-     "claimed": 209058
+     "claimed": 210745
     },
     {
      "amount": 40,
      "printed": 514059,
-     "claimed": 104533
+     "claimed": 105376
     },
     {
      "amount": 30,
      "printed": 1799106,
-     "claimed": 364522
+     "claimed": 367508
     },
     {
      "amount": 20,
      "printed": 3084150,
-     "claimed": 622125
+     "claimed": 627299
     }
    ],
    "source_url": "https://www.texaslottery.com/export/sites/lottery/Games/Scratch_Offs/details.html_252698586.html",
@@ -1199,42 +1199,42 @@
     {
      "amount": 500,
      "printed": 40939,
-     "claimed": 570
+     "claimed": 659
     },
     {
      "amount": 300,
      "printed": 51346,
-     "claimed": 687
+     "claimed": 806
     },
     {
      "amount": 250,
      "printed": 205019,
-     "claimed": 2827
+     "claimed": 3254
     },
     {
      "amount": 200,
      "printed": 204907,
-     "claimed": 2832
+     "claimed": 3257
     },
     {
      "amount": 150,
      "printed": 409965,
-     "claimed": 5899
+     "claimed": 6755
     },
     {
      "amount": 100,
      "printed": 409886,
-     "claimed": 5889
+     "claimed": 6729
     },
     {
      "amount": 75,
      "printed": 410044,
-     "claimed": 5670
+     "claimed": 6530
     },
     {
      "amount": 50,
      "printed": 820009,
-     "claimed": 11385
+     "claimed": 13088
     }
    ],
    "source_url": "https://www.texaslottery.com/export/sites/lottery/Games/Scratch_Offs/details.html_252698588.html",
@@ -1268,52 +1268,52 @@
     {
      "amount": 500,
      "printed": 934,
-     "claimed": 231
+     "claimed": 233
     },
     {
      "amount": 200,
      "printed": 10172,
-     "claimed": 2514
+     "claimed": 2538
     },
     {
      "amount": 50,
      "printed": 91610,
-     "claimed": 22718
+     "claimed": 22894
     },
     {
      "amount": 20,
      "printed": 195310,
-     "claimed": 47571
+     "claimed": 47945
     },
     {
      "amount": 15,
      "printed": 195310,
-     "claimed": 47982
+     "claimed": 48350
     },
     {
      "amount": 10,
      "printed": 488243,
-     "claimed": 116525
+     "claimed": 117479
     },
     {
      "amount": 8,
      "printed": 97622,
-     "claimed": 23142
+     "claimed": 23341
     },
     {
      "amount": 5,
      "printed": 293062,
-     "claimed": 69473
+     "claimed": 70030
     },
     {
      "amount": 4,
      "printed": 1367170,
-     "claimed": 319647
+     "claimed": 322275
     },
     {
      "amount": 2,
      "printed": 2343720,
-     "claimed": 533130
+     "claimed": 537457
     }
    ],
    "source_url": "https://www.texaslottery.com/export/sites/lottery/Games/Scratch_Offs/details.html_252698614.html",
@@ -1342,32 +1342,32 @@
     {
      "amount": 500,
      "printed": 1159,
-     "claimed": 540
+     "claimed": 543
     },
     {
      "amount": 100,
      "printed": 20954,
-     "claimed": 9721
+     "claimed": 9757
     },
     {
      "amount": 50,
      "printed": 42891,
-     "claimed": 19736
+     "claimed": 19811
     },
     {
      "amount": 20,
      "printed": 145940,
-     "claimed": 66703
+     "claimed": 66999
     },
     {
      "amount": 10,
      "printed": 656742,
-     "claimed": 295554
+     "claimed": 296813
     },
     {
      "amount": 5,
      "printed": 583736,
-     "claimed": 256915
+     "claimed": 257909
     }
    ],
    "source_url": "https://www.texaslottery.com/export/sites/lottery/Games/Scratch_Offs/details.html_252698616.html",
@@ -1401,32 +1401,32 @@
     {
      "amount": 100,
      "printed": 6632,
-     "claimed": 2230
+     "claimed": 2236
     },
     {
      "amount": 50,
      "printed": 68821,
-     "claimed": 23370
+     "claimed": 23473
     },
     {
      "amount": 20,
      "printed": 396370,
-     "claimed": 132142
+     "claimed": 132746
     },
     {
      "amount": 15,
      "printed": 396330,
-     "claimed": 131979
+     "claimed": 132558
     },
     {
      "amount": 10,
      "printed": 506378,
-     "claimed": 167003
+     "claimed": 167728
     },
     {
      "amount": 5,
      "printed": 1232988,
-     "claimed": 396490
+     "claimed": 398287
     }
    ],
    "source_url": "https://www.texaslottery.com/export/sites/lottery/Games/Scratch_Offs/details.html_252698617.html",
@@ -1460,37 +1460,37 @@
     {
      "amount": 500,
      "printed": 10476,
-     "claimed": 3181
+     "claimed": 3196
     },
     {
      "amount": 200,
      "printed": 123293,
-     "claimed": 37094
+     "claimed": 37354
     },
     {
      "amount": 150,
      "printed": 64749,
-     "claimed": 19454
+     "claimed": 19590
     },
     {
      "amount": 100,
      "printed": 690781,
-     "claimed": 208457
+     "claimed": 209828
     },
     {
      "amount": 50,
      "printed": 788958,
-     "claimed": 238027
+     "claimed": 239618
     },
     {
      "amount": 40,
      "printed": 690950,
-     "claimed": 208239
+     "claimed": 209592
     },
     {
      "amount": 20,
      "printed": 1973738,
-     "claimed": 585638
+     "claimed": 589514
     }
    ],
    "source_url": "https://www.texaslottery.com/export/sites/lottery/Games/Scratch_Offs/details.html_252698618.html",
@@ -1524,27 +1524,27 @@
     {
      "amount": 500,
      "printed": 5071,
-     "claimed": 141
+     "claimed": 162
     },
     {
      "amount": 200,
      "printed": 81449,
-     "claimed": 2162
+     "claimed": 2532
     },
     {
      "amount": 100,
      "printed": 304631,
-     "claimed": 8910
+     "claimed": 10252
     },
     {
      "amount": 50,
      "printed": 486927,
-     "claimed": 13743
+     "claimed": 15775
     },
     {
      "amount": 20,
      "printed": 669875,
-     "claimed": 18339
+     "claimed": 21144
     }
    ],
    "source_url": "https://www.texaslottery.com/export/sites/lottery/Games/Scratch_Offs/details.html_252698643.html",
@@ -1578,42 +1578,42 @@
     {
      "amount": 500,
      "printed": 5655,
-     "claimed": 239
+     "claimed": 246
     },
     {
      "amount": 200,
      "printed": 67611,
-     "claimed": 2549
+     "claimed": 2663
     },
     {
      "amount": 100,
      "printed": 310858,
-     "claimed": 11722
+     "claimed": 12283
     },
     {
      "amount": 50,
      "printed": 611792,
-     "claimed": 23199
+     "claimed": 24354
     },
     {
      "amount": 30,
      "printed": 1835376,
-     "claimed": 69833
+     "claimed": 73114
     },
     {
      "amount": 20,
      "printed": 1223584,
-     "claimed": 46021
+     "claimed": 48322
     },
     {
      "amount": 15,
      "printed": 1223642,
-     "claimed": 45264
+     "claimed": 47424
     },
     {
      "amount": 10,
      "printed": 3364769,
-     "claimed": 123166
+     "claimed": 128909
     }
    ],
    "source_url": "https://www.texaslottery.com/export/sites/lottery/Games/Scratch_Offs/details.html_252698644.html",
@@ -1652,42 +1652,42 @@
     {
      "amount": 200,
      "printed": 2132,
-     "claimed": 1879
+     "claimed": 1880
     },
     {
      "amount": 100,
      "printed": 10641,
-     "claimed": 9275
+     "claimed": 9291
     },
     {
      "amount": 50,
      "printed": 44878,
-     "claimed": 39695
+     "claimed": 39736
     },
     {
      "amount": 25,
      "printed": 67994,
-     "claimed": 59013
+     "claimed": 59083
     },
     {
      "amount": 20,
      "printed": 169676,
-     "claimed": 147296
+     "claimed": 147447
     },
     {
      "amount": 15,
      "printed": 113123,
-     "claimed": 97745
+     "claimed": 97849
     },
     {
      "amount": 10,
      "printed": 339575,
-     "claimed": 291962
+     "claimed": 292253
     },
     {
      "amount": 5,
      "printed": 509108,
-     "claimed": 425463
+     "claimed": 425906
     }
    ],
    "source_url": "https://www.texaslottery.com/export/sites/lottery/Games/Scratch_Offs/details.html_252698645.html",
@@ -1721,37 +1721,37 @@
     {
      "amount": 500,
      "printed": 3412,
-     "claimed": 109
+     "claimed": 126
     },
     {
      "amount": 200,
      "printed": 22863,
-     "claimed": 756
+     "claimed": 896
     },
     {
      "amount": 100,
      "printed": 81935,
-     "claimed": 2957
+     "claimed": 3468
     },
     {
      "amount": 50,
      "printed": 245895,
-     "claimed": 8647
+     "claimed": 10194
     },
     {
      "amount": 30,
      "printed": 327851,
-     "claimed": 11452
+     "claimed": 13484
     },
     {
      "amount": 20,
      "printed": 532628,
-     "claimed": 18572
+     "claimed": 21849
     },
     {
      "amount": 10,
      "printed": 901643,
-     "claimed": 30462
+     "claimed": 35573
     }
    ],
    "source_url": "https://www.texaslottery.com/export/sites/lottery/Games/Scratch_Offs/details.html_252698646.html",
@@ -1785,37 +1785,37 @@
     {
      "amount": 250,
      "printed": 7662,
-     "claimed": 4419
+     "claimed": 4425
     },
     {
      "amount": 100,
      "printed": 16162,
-     "claimed": 9313
+     "claimed": 9325
     },
     {
      "amount": 50,
      "printed": 42280,
-     "claimed": 24396
+     "claimed": 24430
     },
     {
      "amount": 20,
      "printed": 309310,
-     "claimed": 175645
+     "claimed": 175880
     },
     {
      "amount": 15,
      "printed": 270733,
-     "claimed": 153459
+     "claimed": 153636
     },
     {
      "amount": 10,
      "printed": 347844,
-     "claimed": 196096
+     "claimed": 196365
     },
     {
      "amount": 5,
      "printed": 695852,
-     "claimed": 383624
+     "claimed": 384133
     }
    ],
    "source_url": "https://www.texaslottery.com/export/sites/lottery/Games/Scratch_Offs/details.html_252698647.html",
@@ -1854,22 +1854,22 @@
     {
      "amount": 200,
      "printed": 62292,
-     "claimed": 36789
+     "claimed": 36791
     },
     {
      "amount": 100,
      "printed": 341890,
-     "claimed": 201932
+     "claimed": 201943
     },
     {
      "amount": 50,
      "printed": 537230,
-     "claimed": 316274
+     "claimed": 316296
     },
     {
      "amount": 20,
      "printed": 586038,
-     "claimed": 343205
+     "claimed": 343221
     }
    ],
    "source_url": "https://www.texaslottery.com/export/sites/lottery/Games/Scratch_Offs/details.html_252698648.html",
@@ -1898,42 +1898,42 @@
     {
      "amount": 500,
      "printed": 6077,
-     "claimed": 1418
+     "claimed": 1426
     },
     {
      "amount": 200,
      "printed": 41781,
-     "claimed": 9676
+     "claimed": 9760
     },
     {
      "amount": 100,
      "printed": 255538,
-     "claimed": 58677
+     "claimed": 59130
     },
     {
      "amount": 50,
      "printed": 815889,
-     "claimed": 187030
+     "claimed": 188649
     },
     {
      "amount": 20,
      "printed": 815889,
-     "claimed": 186014
+     "claimed": 187641
     },
     {
      "amount": 15,
      "printed": 815889,
-     "claimed": 185234
+     "claimed": 186810
     },
     {
      "amount": 10,
      "printed": 6119173,
-     "claimed": 1376011
+     "claimed": 1387652
     },
     {
      "amount": 5,
      "printed": 7342990,
-     "claimed": 1603652
+     "claimed": 1617269
     }
    ],
    "source_url": "https://www.texaslottery.com/export/sites/lottery/Games/Scratch_Offs/details.html_252698649.html",
@@ -1962,62 +1962,62 @@
     {
      "amount": 250,
      "printed": 4581,
-     "claimed": 100
+     "claimed": 105
     },
     {
      "amount": 80,
      "printed": 14293,
-     "claimed": 346
+     "claimed": 368
     },
     {
      "amount": 50,
      "printed": 30598,
-     "claimed": 709
+     "claimed": 755
     },
     {
      "amount": 33,
      "printed": 97792,
-     "claimed": 2313
+     "claimed": 2461
     },
     {
      "amount": 30,
      "printed": 204036,
-     "claimed": 4746
+     "claimed": 5001
     },
     {
      "amount": 20,
      "printed": 204105,
-     "claimed": 4723
+     "claimed": 4997
     },
     {
      "amount": 18,
      "printed": 306200,
-     "claimed": 7219
+     "claimed": 7644
     },
     {
      "amount": 15,
      "printed": 611532,
-     "claimed": 14330
+     "claimed": 15213
     },
     {
      "amount": 10,
      "printed": 611614,
-     "claimed": 14027
+     "claimed": 14895
     },
     {
      "amount": 8,
      "printed": 816038,
-     "claimed": 18547
+     "claimed": 19688
     },
     {
      "amount": 5,
      "printed": 1224398,
-     "claimed": 27157
+     "claimed": 28770
     },
     {
      "amount": 3,
      "printed": 2855990,
-     "claimed": 61589
+     "claimed": 65344
     }
    ],
    "source_url": "https://www.texaslottery.com/export/sites/lottery/Games/Scratch_Offs/details.html_252698651.html",
@@ -2046,47 +2046,47 @@
     {
      "amount": 500,
      "printed": 1683,
-     "claimed": 781
+     "claimed": 782
     },
     {
      "amount": 200,
      "printed": 4468,
-     "claimed": 2041
+     "claimed": 2050
     },
     {
      "amount": 100,
      "printed": 46657,
-     "claimed": 21258
+     "claimed": 21340
     },
     {
      "amount": 50,
      "printed": 223383,
-     "claimed": 101638
+     "claimed": 102144
     },
     {
      "amount": 25,
      "printed": 447083,
-     "claimed": 202970
+     "claimed": 203961
     },
     {
      "amount": 20,
      "printed": 595900,
-     "claimed": 270021
+     "claimed": 271305
     },
     {
      "amount": 15,
      "printed": 893933,
-     "claimed": 403992
+     "claimed": 405934
     },
     {
      "amount": 10,
      "printed": 893731,
-     "claimed": 400805
+     "claimed": 402713
     },
     {
      "amount": 5,
      "printed": 2383734,
-     "claimed": 1023725
+     "claimed": 1028621
     }
    ],
    "source_url": "https://www.texaslottery.com/export/sites/lottery/Games/Scratch_Offs/details.html_252698652.html",
@@ -2115,42 +2115,42 @@
     {
      "amount": 500,
      "printed": 1672,
-     "claimed": 1356
+     "claimed": 1361
     },
     {
      "amount": 100,
      "printed": 3491,
-     "claimed": 2847
+     "claimed": 2852
     },
     {
      "amount": 50,
      "printed": 26596,
-     "claimed": 21470
+     "claimed": 21512
     },
     {
      "amount": 20,
      "printed": 91160,
-     "claimed": 73307
+     "claimed": 73423
     },
     {
      "amount": 15,
      "printed": 73037,
-     "claimed": 58386
+     "claimed": 58497
     },
     {
      "amount": 10,
      "printed": 145870,
-     "claimed": 115225
+     "claimed": 115411
     },
     {
      "amount": 5,
      "printed": 583889,
-     "claimed": 457239
+     "claimed": 458035
     },
     {
      "amount": 2,
      "printed": 948597,
-     "claimed": 721544
+     "claimed": 722806
     }
    ],
    "source_url": "https://www.texaslottery.com/export/sites/lottery/Games/Scratch_Offs/details.html_252698674.html",
@@ -2189,32 +2189,32 @@
     {
      "amount": 500,
      "printed": 4299,
-     "claimed": 2802
+     "claimed": 2804
     },
     {
      "amount": 200,
      "printed": 58204,
-     "claimed": 37880
+     "claimed": 37943
     },
     {
      "amount": 100,
      "printed": 128439,
-     "claimed": 83416
+     "claimed": 83536
     },
     {
      "amount": 50,
      "printed": 359514,
-     "claimed": 231978
+     "claimed": 232280
     },
     {
      "amount": 40,
      "printed": 308053,
-     "claimed": 198627
+     "claimed": 198912
     },
     {
      "amount": 20,
      "printed": 513205,
-     "claimed": 329396
+     "claimed": 329842
     }
    ],
    "source_url": "https://www.texaslottery.com/export/sites/lottery/Games/Scratch_Offs/details.html_252698675.html",
@@ -2253,37 +2253,37 @@
     {
      "amount": 500,
      "printed": 1270,
-     "claimed": 878
+     "claimed": 880
     },
     {
      "amount": 200,
      "printed": 12727,
-     "claimed": 8846
+     "claimed": 8860
     },
     {
      "amount": 100,
      "printed": 96977,
-     "claimed": 67699
+     "claimed": 67783
     },
     {
      "amount": 50,
      "printed": 152688,
-     "claimed": 106630
+     "claimed": 106748
     },
     {
      "amount": 30,
      "printed": 343712,
-     "claimed": 239825
+     "claimed": 240135
     },
     {
      "amount": 20,
      "printed": 458090,
-     "claimed": 318617
+     "claimed": 319041
     },
     {
      "amount": 10,
      "printed": 801781,
-     "claimed": 548419
+     "claimed": 549140
     }
    ],
    "source_url": "https://www.texaslottery.com/export/sites/lottery/Games/Scratch_Offs/details.html_252698676.html",
@@ -2322,37 +2322,37 @@
     {
      "amount": 200,
      "printed": 4222,
-     "claimed": 2548
+     "claimed": 2552
     },
     {
      "amount": 100,
      "printed": 21507,
-     "claimed": 12980
+     "claimed": 12996
     },
     {
      "amount": 50,
      "printed": 135382,
-     "claimed": 81299
+     "claimed": 81361
     },
     {
      "amount": 25,
      "printed": 135382,
-     "claimed": 81234
+     "claimed": 81302
     },
     {
      "amount": 20,
      "printed": 236927,
-     "claimed": 142214
+     "claimed": 142336
     },
     {
      "amount": 10,
      "printed": 812278,
-     "claimed": 481252
+     "claimed": 481644
     },
     {
      "amount": 5,
      "printed": 1015400,
-     "claimed": 588363
+     "claimed": 588906
     }
    ],
    "source_url": "https://www.texaslottery.com/export/sites/lottery/Games/Scratch_Offs/details.html_252698677.html",
@@ -2376,47 +2376,47 @@
     {
      "amount": 90,
      "printed": 1171,
-     "claimed": 665
+     "claimed": 667
     },
     {
      "amount": 60,
      "printed": 1235,
-     "claimed": 667
+     "claimed": 668
     },
     {
      "amount": 30,
      "printed": 5058,
-     "claimed": 2779
+     "claimed": 2789
     },
     {
      "amount": 20,
      "printed": 108498,
-     "claimed": 57254
+     "claimed": 57442
     },
     {
      "amount": 10,
      "printed": 135690,
-     "claimed": 73366
+     "claimed": 73586
     },
     {
      "amount": 6,
      "printed": 189989,
-     "claimed": 96486
+     "claimed": 96789
     },
     {
      "amount": 3,
      "printed": 325327,
-     "claimed": 168488
+     "claimed": 169044
     },
     {
      "amount": 2,
      "printed": 1084759,
-     "claimed": 500578
+     "claimed": 502204
     },
     {
      "amount": 1,
      "printed": 1627470,
-     "claimed": 791547
+     "claimed": 794097
     }
    ],
    "source_url": "https://www.texaslottery.com/export/sites/lottery/Games/Scratch_Offs/details.html_252698678.html",
@@ -2450,32 +2450,32 @@
     {
      "amount": 500,
      "printed": 7748,
-     "claimed": 3937
+     "claimed": 3943
     },
     {
      "amount": 100,
      "printed": 133012,
-     "claimed": 67791
+     "claimed": 67909
     },
     {
      "amount": 50,
      "printed": 163802,
-     "claimed": 83373
+     "claimed": 83543
     },
     {
      "amount": 30,
      "printed": 327604,
-     "claimed": 166114
+     "claimed": 166471
     },
     {
      "amount": 20,
      "printed": 573378,
-     "claimed": 290054
+     "claimed": 290646
     },
     {
      "amount": 10,
      "printed": 900755,
-     "claimed": 446741
+     "claimed": 447731
     }
    ],
    "source_url": "https://www.texaslottery.com/export/sites/lottery/Games/Scratch_Offs/details.html_252698680.html",
@@ -2504,32 +2504,32 @@
     {
      "amount": 500,
      "printed": 15412,
-     "claimed": 6469
+     "claimed": 6488
     },
     {
      "amount": 300,
      "printed": 127869,
-     "claimed": 53717
+     "claimed": 53847
     },
     {
      "amount": 150,
      "printed": 204963,
-     "claimed": 85860
+     "claimed": 86081
     },
     {
      "amount": 100,
      "printed": 410035,
-     "claimed": 171992
+     "claimed": 172414
     },
     {
      "amount": 50,
      "printed": 573722,
-     "claimed": 239457
+     "claimed": 240100
     },
     {
      "amount": 30,
      "printed": 983286,
-     "claimed": 408839
+     "claimed": 409944
     }
    ],
    "source_url": "https://www.texaslottery.com/export/sites/lottery/Games/Scratch_Offs/details.html_252698683.html",
@@ -2568,12 +2568,12 @@
     {
      "amount": 100,
      "printed": 17061,
-     "claimed": 16209
+     "claimed": 16211
     },
     {
      "amount": 50,
      "printed": 68325,
-     "claimed": 64791
+     "claimed": 64797
     },
     {
      "amount": 30,
@@ -2583,17 +2583,17 @@
     {
      "amount": 20,
      "printed": 136526,
-     "claimed": 128459
+     "claimed": 128467
     },
     {
      "amount": 10,
      "printed": 393033,
-     "claimed": 365814
+     "claimed": 365839
     },
     {
      "amount": 5,
      "printed": 529441,
-     "claimed": 483523
+     "claimed": 483576
     }
    ],
    "source_url": "https://www.texaslottery.com/export/sites/lottery/Games/Scratch_Offs/details.html_252698707.html",
@@ -2627,32 +2627,32 @@
     {
      "amount": 500,
      "printed": 9163,
-     "claimed": 4467
+     "claimed": 4473
     },
     {
      "amount": 200,
      "printed": 84141,
-     "claimed": 40735
+     "claimed": 40763
     },
     {
      "amount": 100,
      "printed": 193821,
-     "claimed": 93872
+     "claimed": 93950
     },
     {
      "amount": 50,
      "printed": 489737,
-     "claimed": 237184
+     "claimed": 237410
     },
     {
      "amount": 40,
      "printed": 183489,
-     "claimed": 88745
+     "claimed": 88832
     },
     {
      "amount": 20,
      "printed": 733928,
-     "claimed": 352544
+     "claimed": 352909
     }
    ],
    "source_url": "https://www.texaslottery.com/export/sites/lottery/Games/Scratch_Offs/details.html_252698709.html",
@@ -2691,37 +2691,37 @@
     {
      "amount": 500,
      "printed": 2646,
-     "claimed": 1536
+     "claimed": 1539
     },
     {
      "amount": 200,
      "printed": 17458,
-     "claimed": 10170
+     "claimed": 10179
     },
     {
      "amount": 100,
      "printed": 72523,
-     "claimed": 42399
+     "claimed": 42444
     },
     {
      "amount": 50,
      "printed": 276930,
-     "claimed": 162001
+     "claimed": 162180
     },
     {
      "amount": 30,
      "printed": 276843,
-     "claimed": 161546
+     "claimed": 161688
     },
     {
      "amount": 20,
      "printed": 474627,
-     "claimed": 274269
+     "claimed": 274521
     },
     {
      "amount": 10,
      "printed": 949443,
-     "claimed": 547456
+     "claimed": 547988
     }
    ],
    "source_url": "https://www.texaslottery.com/export/sites/lottery/Games/Scratch_Offs/details.html_252698710.html",
@@ -2755,27 +2755,27 @@
     {
      "amount": 500,
      "printed": 3084,
-     "claimed": 1937
+     "claimed": 1938
     },
     {
      "amount": 200,
      "printed": 71653,
-     "claimed": 45295
+     "claimed": 45341
     },
     {
      "amount": 100,
      "printed": 291191,
-     "claimed": 185938
+     "claimed": 186134
     },
     {
      "amount": 50,
      "printed": 582417,
-     "claimed": 370199
+     "claimed": 370563
     },
     {
      "amount": 20,
      "printed": 629764,
-     "claimed": 397922
+     "claimed": 398366
     }
    ],
    "source_url": "https://www.texaslottery.com/export/sites/lottery/Games/Scratch_Offs/details.html_252698712.html",
@@ -2809,42 +2809,42 @@
     {
      "amount": 500,
      "printed": 5023,
-     "claimed": 695
+     "claimed": 703
     },
     {
      "amount": 200,
      "printed": 65261,
-     "claimed": 9140
+     "claimed": 9220
     },
     {
      "amount": 100,
      "printed": 298968,
-     "claimed": 41988
+     "claimed": 42405
     },
     {
      "amount": 50,
      "printed": 602786,
-     "claimed": 84294
+     "claimed": 85101
     },
     {
      "amount": 30,
      "printed": 1808358,
-     "claimed": 252880
+     "claimed": 255338
     },
     {
      "amount": 20,
      "printed": 1205572,
-     "claimed": 167460
+     "claimed": 169102
     },
     {
      "amount": 15,
      "printed": 1205176,
-     "claimed": 165336
+     "claimed": 166923
     },
     {
      "amount": 10,
      "printed": 3315917,
-     "claimed": 452131
+     "claimed": 456547
     }
    ],
    "source_url": "https://www.texaslottery.com/export/sites/lottery/Games/Scratch_Offs/details.html_252698713.html",
@@ -2937,37 +2937,37 @@
     {
      "amount": 500,
      "printed": 538,
-     "claimed": 292
+     "claimed": 293
     },
     {
      "amount": 250,
      "printed": 2172,
-     "claimed": 1175
+     "claimed": 1182
     },
     {
      "amount": 100,
      "printed": 12164,
-     "claimed": 6345
+     "claimed": 6404
     },
     {
      "amount": 50,
      "printed": 34220,
-     "claimed": 17948
+     "claimed": 18126
     },
     {
      "amount": 25,
      "printed": 91490,
-     "claimed": 47752
+     "claimed": 48175
     },
     {
      "amount": 15,
      "printed": 559437,
-     "claimed": 288815
+     "claimed": 291511
     },
     {
      "amount": 5,
      "printed": 502356,
-     "claimed": 250168
+     "claimed": 252573
     }
    ],
    "source_url": "https://www.texaslottery.com/export/sites/lottery/Games/Scratch_Offs/details.html_252698738.html",
@@ -2986,32 +2986,32 @@
     {
      "amount": 200,
      "printed": 7609,
-     "claimed": 4365
+     "claimed": 4368
     },
     {
      "amount": 50,
      "printed": 22971,
-     "claimed": 13074
+     "claimed": 13083
     },
     {
      "amount": 20,
      "printed": 110077,
-     "claimed": 62698
+     "claimed": 62760
     },
     {
      "amount": 10,
      "printed": 220188,
-     "claimed": 124032
+     "claimed": 124142
     },
     {
      "amount": 5,
      "printed": 587116,
-     "claimed": 325570
+     "claimed": 325916
     },
     {
      "amount": 2,
      "printed": 954072,
-     "claimed": 515652
+     "claimed": 516135
     }
    ],
    "source_url": "https://www.texaslottery.com/export/sites/lottery/Games/Scratch_Offs/details.html_252698740.html",
@@ -3045,32 +3045,32 @@
     {
      "amount": 500,
      "printed": 6537,
-     "claimed": 4202
+     "claimed": 4204
     },
     {
      "amount": 200,
      "printed": 46728,
-     "claimed": 30021
+     "claimed": 30036
     },
     {
      "amount": 100,
      "printed": 427807,
-     "claimed": 274939
+     "claimed": 275105
     },
     {
      "amount": 50,
      "printed": 285297,
-     "claimed": 182964
+     "claimed": 183066
     },
     {
      "amount": 40,
      "printed": 356634,
-     "claimed": 228852
+     "claimed": 228993
     },
     {
      "amount": 20,
      "printed": 713264,
-     "claimed": 454267
+     "claimed": 454578
     }
    ],
    "source_url": "https://www.texaslottery.com/export/sites/lottery/Games/Scratch_Offs/details.html_252698741.html",
@@ -3109,32 +3109,32 @@
     {
      "amount": 200,
      "printed": 15015,
-     "claimed": 10000
+     "claimed": 10006
     },
     {
      "amount": 100,
      "printed": 116898,
-     "claimed": 77668
+     "claimed": 77726
     },
     {
      "amount": 50,
      "printed": 472544,
-     "claimed": 313303
+     "claimed": 313555
     },
     {
      "amount": 30,
      "printed": 354144,
-     "claimed": 234301
+     "claimed": 234469
     },
     {
      "amount": 20,
      "printed": 826316,
-     "claimed": 545113
+     "claimed": 545526
     },
     {
      "amount": 10,
      "printed": 1180617,
-     "claimed": 769598
+     "claimed": 770214
     }
    ],
    "source_url": "https://www.texaslottery.com/export/sites/lottery/Games/Scratch_Offs/details.html_252698742.html",
@@ -3168,47 +3168,47 @@
     {
      "amount": 150,
      "printed": 2713,
-     "claimed": 1107
+     "claimed": 1109
     },
     {
      "amount": 90,
      "printed": 10772,
-     "claimed": 4441
+     "claimed": 4447
     },
     {
      "amount": 45,
      "printed": 17217,
-     "claimed": 7172
+     "claimed": 7186
     },
     {
      "amount": 30,
      "printed": 103266,
-     "claimed": 42434
+     "claimed": 42488
     },
     {
      "amount": 20,
      "printed": 240691,
-     "claimed": 99619
+     "claimed": 99727
     },
     {
      "amount": 15,
      "printed": 516273,
-     "claimed": 211867
+     "claimed": 212141
     },
     {
      "amount": 10,
      "printed": 619463,
-     "claimed": 253831
+     "claimed": 254176
     },
     {
      "amount": 5,
      "printed": 688271,
-     "claimed": 276580
+     "claimed": 276924
     },
     {
      "amount": 3,
      "printed": 1720521,
-     "claimed": 684756
+     "claimed": 685684
     }
    ],
    "source_url": "https://www.texaslottery.com/export/sites/lottery/Games/Scratch_Offs/details.html_252698744.html",
@@ -3311,32 +3311,32 @@
     {
      "amount": 500,
      "printed": 3897,
-     "claimed": 2092
+     "claimed": 2095
     },
     {
      "amount": 200,
      "printed": 55959,
-     "claimed": 30046
+     "claimed": 30100
     },
     {
      "amount": 100,
      "printed": 293490,
-     "claimed": 157719
+     "claimed": 157990
     },
     {
      "amount": 75,
      "printed": 97871,
-     "claimed": 52261
+     "claimed": 52350
     },
     {
      "amount": 50,
      "printed": 489077,
-     "claimed": 261932
+     "claimed": 262439
     },
     {
      "amount": 20,
      "printed": 636025,
-     "claimed": 337693
+     "claimed": 338320
     }
    ],
    "source_url": "https://www.texaslottery.com/export/sites/lottery/Games/Scratch_Offs/details.html_252698770.html",
@@ -3365,37 +3365,37 @@
     {
      "amount": 500,
      "printed": 500,
-     "claimed": 36
+     "claimed": 41
     },
     {
      "amount": 100,
      "printed": 19717,
-     "claimed": 946
+     "claimed": 1137
     },
     {
      "amount": 50,
      "printed": 66642,
-     "claimed": 3359
+     "claimed": 3997
     },
     {
      "amount": 20,
      "printed": 133284,
-     "claimed": 6600
+     "claimed": 7814
     },
     {
      "amount": 15,
      "printed": 133284,
-     "claimed": 6637
+     "claimed": 7814
     },
     {
      "amount": 10,
      "printed": 366515,
-     "claimed": 17853
+     "claimed": 20984
     },
     {
      "amount": 5,
      "printed": 533168,
-     "claimed": 24468
+     "claimed": 28980
     }
    ],
    "source_url": "https://www.texaslottery.com/export/sites/lottery/Games/Scratch_Offs/details.html_252698772.html",
@@ -3429,32 +3429,32 @@
     {
      "amount": 500,
      "printed": 4061,
-     "claimed": 967
+     "claimed": 974
     },
     {
      "amount": 200,
      "printed": 67719,
-     "claimed": 16159
+     "claimed": 16288
     },
     {
      "amount": 100,
      "printed": 303611,
-     "claimed": 73246
+     "claimed": 73896
     },
     {
      "amount": 75,
      "printed": 121494,
-     "claimed": 29213
+     "claimed": 29444
     },
     {
      "amount": 40,
      "printed": 486024,
-     "claimed": 116812
+     "claimed": 117838
     },
     {
      "amount": 20,
      "printed": 607233,
-     "claimed": 143427
+     "claimed": 144691
     }
    ],
    "source_url": "https://www.texaslottery.com/export/sites/lottery/Games/Scratch_Offs/details.html_252699453.html",
@@ -3488,27 +3488,27 @@
     {
      "amount": 500,
      "printed": 62975,
-     "claimed": 36572
+     "claimed": 36620
     },
     {
      "amount": 300,
      "printed": 71890,
-     "claimed": 41730
+     "claimed": 41788
     },
     {
      "amount": 200,
      "printed": 250121,
-     "claimed": 146093
+     "claimed": 146290
     },
     {
      "amount": 100,
      "printed": 562893,
-     "claimed": 328580
+     "claimed": 329009
     },
     {
      "amount": 50,
      "printed": 499843,
-     "claimed": 290374
+     "claimed": 290819
     }
    ],
    "source_url": "https://www.texaslottery.com/export/sites/lottery/Games/Scratch_Offs/details.html_252699480.html",
@@ -3532,17 +3532,17 @@
     {
      "amount": 500,
      "printed": 23858,
-     "claimed": 9135
+     "claimed": 9171
     },
     {
      "amount": 200,
      "printed": 99302,
-     "claimed": 38982
+     "claimed": 39165
     },
     {
      "amount": 100,
      "printed": 397274,
-     "claimed": 153232
+     "claimed": 153997
     }
    ],
    "source_url": "https://www.texaslottery.com/export/sites/lottery/Games/Scratch_Offs/details.html_252699512.html",
@@ -3576,32 +3576,32 @@
     {
      "amount": 500,
      "printed": 46836,
-     "claimed": 30967
+     "claimed": 30988
     },
     {
      "amount": 400,
      "printed": 65950,
-     "claimed": 43627
+     "claimed": 43677
     },
     {
      "amount": 250,
      "printed": 77490,
-     "claimed": 51238
+     "claimed": 51305
     },
     {
      "amount": 150,
      "printed": 290734,
-     "claimed": 192089
+     "claimed": 192277
     },
     {
      "amount": 100,
      "printed": 406919,
-     "claimed": 268521
+     "claimed": 268780
     },
     {
      "amount": 50,
      "printed": 348790,
-     "claimed": 229687
+     "claimed": 229932
     }
    ],
    "source_url": "https://www.texaslottery.com/export/sites/lottery/Games/Scratch_Offs/details.html_252699513.html",
@@ -3635,42 +3635,42 @@
     {
      "amount": 500,
      "printed": 4186,
-     "claimed": 3870
+     "claimed": 3874
     },
     {
      "amount": 200,
      "printed": 54383,
-     "claimed": 50064
+     "claimed": 50084
     },
     {
      "amount": 100,
      "printed": 252885,
-     "claimed": 232846
+     "claimed": 232942
     },
     {
      "amount": 50,
      "printed": 501740,
-     "claimed": 461062
+     "claimed": 461278
     },
     {
      "amount": 30,
      "printed": 1505220,
-     "claimed": 1386385
+     "claimed": 1386949
     },
     {
      "amount": 20,
      "printed": 1003480,
-     "claimed": 920617
+     "claimed": 920997
     },
     {
      "amount": 15,
      "printed": 1003846,
-     "claimed": 909788
+     "claimed": 910174
     },
     {
      "amount": 10,
      "printed": 2759021,
-     "claimed": 2493391
+     "claimed": 2494393
     }
    ],
    "source_url": "https://www.texaslottery.com/export/sites/lottery/Games/Scratch_Offs/details.html_252699514.html",
@@ -3704,42 +3704,42 @@
     {
      "amount": 500,
      "printed": 6337,
-     "claimed": 5489
+     "claimed": 5492
     },
     {
      "amount": 200,
      "printed": 76080,
-     "claimed": 65651
+     "claimed": 65710
     },
     {
      "amount": 100,
      "printed": 354588,
-     "claimed": 305835
+     "claimed": 306084
     },
     {
      "amount": 50,
      "printed": 689191,
-     "claimed": 593596
+     "claimed": 594175
     },
     {
      "amount": 30,
      "printed": 2067573,
-     "claimed": 1784425
+     "claimed": 1785979
     },
     {
      "amount": 20,
      "printed": 1378382,
-     "claimed": 1184775
+     "claimed": 1185804
     },
     {
      "amount": 15,
      "printed": 1378579,
-     "claimed": 1169540
+     "claimed": 1170580
     },
     {
      "amount": 10,
      "printed": 3790255,
-     "claimed": 3205972
+     "claimed": 3208669
     }
    ],
    "source_url": "https://www.texaslottery.com/export/sites/lottery/Games/Scratch_Offs/details.html_252699542.html",
@@ -3773,42 +3773,42 @@
     {
      "amount": 500,
      "printed": 3719,
-     "claimed": 3021
+     "claimed": 3027
     },
     {
      "amount": 200,
      "printed": 22149,
-     "claimed": 18112
+     "claimed": 18146
     },
     {
      "amount": 100,
      "printed": 135237,
-     "claimed": 110298
+     "claimed": 110515
     },
     {
      "amount": 80,
      "printed": 83953,
-     "claimed": 68595
+     "claimed": 68755
     },
     {
      "amount": 50,
      "printed": 447865,
-     "claimed": 364881
+     "claimed": 365587
     },
     {
      "amount": 30,
      "printed": 1567555,
-     "claimed": 1274987
+     "claimed": 1277422
     },
     {
      "amount": 20,
      "printed": 1567547,
-     "claimed": 1269801
+     "claimed": 1272193
     },
     {
      "amount": 10,
      "printed": 2463136,
-     "claimed": 1945044
+     "claimed": 1948833
     }
    ],
    "source_url": "https://www.texaslottery.com/export/sites/lottery/Games/Scratch_Offs/details.html_252699543.html",
@@ -3837,7 +3837,7 @@
     {
      "amount": 500,
      "printed": 2036,
-     "claimed": 1541
+     "claimed": 1546
     },
     {
      "amount": 400,
@@ -3847,52 +3847,52 @@
     {
      "amount": 300,
      "printed": 2034,
-     "claimed": 1511
+     "claimed": 1513
     },
     {
      "amount": 200,
      "printed": 3896,
-     "claimed": 2929
+     "claimed": 2936
     },
     {
      "amount": 100,
      "printed": 57728,
-     "claimed": 43464
+     "claimed": 43548
     },
     {
      "amount": 50,
      "printed": 184345,
-     "claimed": 139616
+     "claimed": 139897
     },
     {
      "amount": 30,
      "printed": 57767,
-     "claimed": 43642
+     "claimed": 43749
     },
     {
      "amount": 25,
      "printed": 346762,
-     "claimed": 259568
+     "claimed": 260059
     },
     {
      "amount": 20,
      "printed": 288930,
-     "claimed": 216019
+     "claimed": 216417
     },
     {
      "amount": 15,
      "printed": 404589,
-     "claimed": 300676
+     "claimed": 301245
     },
     {
      "amount": 10,
      "printed": 924841,
-     "claimed": 679154
+     "claimed": 680428
     },
     {
      "amount": 5,
      "printed": 1792084,
-     "claimed": 1305510
+     "claimed": 1308029
     }
    ],
    "source_url": "https://www.texaslottery.com/export/sites/lottery/Games/Scratch_Offs/details.html_252699544.html",
@@ -3931,22 +3931,22 @@
     {
      "amount": 500,
      "printed": 188129,
-     "claimed": 103596
+     "claimed": 103654
     },
     {
      "amount": 400,
      "printed": 187928,
-     "claimed": 103474
+     "claimed": 103548
     },
     {
      "amount": 250,
      "printed": 188129,
-     "claimed": 103214
+     "claimed": 103262
     },
     {
      "amount": 200,
      "printed": 847331,
-     "claimed": 464544
+     "claimed": 464827
     }
    ],
    "source_url": "https://www.texaslottery.com/export/sites/lottery/Games/Scratch_Offs/details.html_252699546.html",
@@ -3975,42 +3975,42 @@
     {
      "amount": 500,
      "printed": 2110,
-     "claimed": 1053
+     "claimed": 1054
     },
     {
      "amount": 100,
      "printed": 40298,
-     "claimed": 19944
+     "claimed": 20013
     },
     {
      "amount": 50,
      "printed": 99461,
-     "claimed": 49411
+     "claimed": 49589
     },
     {
      "amount": 20,
      "printed": 298297,
-     "claimed": 147636
+     "claimed": 148135
     },
     {
      "amount": 15,
      "printed": 347883,
-     "claimed": 171666
+     "claimed": 172318
     },
     {
      "amount": 10,
      "printed": 1192980,
-     "claimed": 584492
+     "claimed": 586544
     },
     {
      "amount": 5,
      "printed": 1391852,
-     "claimed": 671591
+     "claimed": 673976
     },
     {
      "amount": 3,
      "printed": 2734034,
-     "claimed": 1256620
+     "claimed": 1261321
     }
    ],
    "source_url": "https://www.texaslottery.com/export/sites/lottery/Games/Scratch_Offs/details.html_252699549.html",
@@ -4049,32 +4049,32 @@
     {
      "amount": 500,
      "printed": 9890,
-     "claimed": 6320
+     "claimed": 6330
     },
     {
      "amount": 200,
      "printed": 122225,
-     "claimed": 79513
+     "claimed": 79615
     },
     {
      "amount": 100,
      "printed": 488578,
-     "claimed": 318093
+     "claimed": 318404
     },
     {
      "amount": 75,
      "printed": 183236,
-     "claimed": 119066
+     "claimed": 119203
     },
     {
      "amount": 50,
      "printed": 305285,
-     "claimed": 197968
+     "claimed": 198169
     },
     {
      "amount": 30,
      "printed": 610777,
-     "claimed": 395199
+     "claimed": 395611
     }
    ],
    "source_url": "https://www.texaslottery.com/export/sites/lottery/Games/Scratch_Offs/details.html_252699550.html",
@@ -4118,42 +4118,42 @@
     {
      "amount": 500,
      "printed": 40169,
-     "claimed": 34651
+     "claimed": 34706
     },
     {
      "amount": 300,
      "printed": 50226,
-     "claimed": 43430
+     "claimed": 43486
     },
     {
      "amount": 250,
      "printed": 200822,
-     "claimed": 173080
+     "claimed": 173309
     },
     {
      "amount": 200,
      "printed": 200842,
-     "claimed": 173233
+     "claimed": 173457
     },
     {
      "amount": 150,
      "printed": 401588,
-     "claimed": 346086
+     "claimed": 346518
     },
     {
      "amount": 100,
      "printed": 401591,
-     "claimed": 346051
+     "claimed": 346470
     },
     {
      "amount": 75,
      "printed": 401585,
-     "claimed": 345672
+     "claimed": 346088
     },
     {
      "amount": 50,
      "printed": 803173,
-     "claimed": 690952
+     "claimed": 691808
     }
    ],
    "source_url": "https://www.texaslottery.com/export/sites/lottery/Games/Scratch_Offs/details.html_252699573.html",
@@ -4192,7 +4192,7 @@
     {
      "amount": 200,
      "printed": 127255,
-     "claimed": 124945
+     "claimed": 124946
     },
     {
      "amount": 150,
@@ -4202,22 +4202,22 @@
     {
      "amount": 100,
      "printed": 712532,
-     "claimed": 698336
+     "claimed": 698342
     },
     {
      "amount": 50,
      "printed": 814222,
-     "claimed": 799054
+     "claimed": 799056
     },
     {
      "amount": 40,
      "printed": 712485,
-     "claimed": 698598
+     "claimed": 698605
     },
     {
      "amount": 20,
      "printed": 2035408,
-     "claimed": 1968617
+     "claimed": 1968658
     }
    ],
    "source_url": "https://www.texaslottery.com/export/sites/lottery/Games/Scratch_Offs/details.html_252699574.html",
@@ -4256,47 +4256,47 @@
     {
      "amount": 500,
      "printed": 11290,
-     "claimed": 10826
+     "claimed": 10828
     },
     {
      "amount": 250,
      "printed": 63014,
-     "claimed": 60442
+     "claimed": 60472
     },
     {
      "amount": 200,
      "printed": 174386,
-     "claimed": 166663
+     "claimed": 166730
     },
     {
      "amount": 150,
      "printed": 193706,
-     "claimed": 185390
+     "claimed": 185479
     },
     {
      "amount": 100,
      "printed": 866645,
-     "claimed": 828350
+     "claimed": 828706
     },
     {
      "amount": 50,
      "printed": 968409,
-     "claimed": 928931
+     "claimed": 929348
     },
     {
      "amount": 40,
      "printed": 484034,
-     "claimed": 463866
+     "claimed": 464100
     },
     {
      "amount": 30,
      "printed": 1695038,
-     "claimed": 1621384
+     "claimed": 1622137
     },
     {
      "amount": 20,
      "printed": 2904374,
-     "claimed": 2772868
+     "claimed": 2774076
     }
    ],
    "source_url": "https://www.texaslottery.com/export/sites/lottery/Games/Scratch_Offs/details.html_252699579.html",
@@ -4315,17 +4315,17 @@
     {
      "amount": 500,
      "printed": 10176,
-     "claimed": 4153
+     "claimed": 4176
     },
     {
      "amount": 100,
      "printed": 254956,
-     "claimed": 103933
+     "claimed": 104357
     },
     {
      "amount": 50,
      "printed": 816361,
-     "claimed": 330469
+     "claimed": 331823
     }
    ],
    "source_url": "https://www.texaslottery.com/export/sites/lottery/Games/Scratch_Offs/details.html_252699582.html",
@@ -4354,7 +4354,7 @@
     {
      "amount": 500,
      "printed": 5937,
-     "claimed": 5619
+     "claimed": 5620
     },
     {
      "amount": 200,
@@ -4364,32 +4364,32 @@
     {
      "amount": 100,
      "printed": 247251,
-     "claimed": 234001
+     "claimed": 234004
     },
     {
      "amount": 50,
      "printed": 789329,
-     "claimed": 745015
+     "claimed": 745020
     },
     {
      "amount": 20,
      "printed": 789329,
-     "claimed": 745132
+     "claimed": 745152
     },
     {
      "amount": 15,
      "printed": 789329,
-     "claimed": 743011
+     "claimed": 743030
     },
     {
      "amount": 10,
      "printed": 5919900,
-     "claimed": 5537236
+     "claimed": 5537393
     },
     {
      "amount": 5,
      "printed": 7104096,
-     "claimed": 6484260
+     "claimed": 6484473
     }
    ],
    "source_url": "https://www.texaslottery.com/export/sites/lottery/Games/Scratch_Offs/details.html_252699605.html",
@@ -4418,57 +4418,57 @@
     {
      "amount": 500,
      "printed": 913,
-     "claimed": 633
+     "claimed": 638
     },
     {
      "amount": 100,
      "printed": 3625,
-     "claimed": 2473
+     "claimed": 2476
     },
     {
      "amount": 50,
      "printed": 14326,
-     "claimed": 9668
+     "claimed": 9685
     },
     {
      "amount": 30,
      "printed": 22706,
-     "claimed": 15513
+     "claimed": 15540
     },
     {
      "amount": 20,
      "printed": 144968,
-     "claimed": 98771
+     "claimed": 98931
     },
     {
      "amount": 15,
      "printed": 181147,
-     "claimed": 125652
+     "claimed": 125847
     },
     {
      "amount": 10,
      "printed": 289962,
-     "claimed": 195429
+     "claimed": 195742
     },
     {
      "amount": 6,
      "printed": 434904,
-     "claimed": 291465
+     "claimed": 291919
     },
     {
      "amount": 5,
      "printed": 870000,
-     "claimed": 587225
+     "claimed": 588200
     },
     {
      "amount": 3,
      "printed": 652246,
-     "claimed": 427361
+     "claimed": 428044
     },
     {
      "amount": 2,
      "printed": 1812218,
-     "claimed": 1189681
+     "claimed": 1191662
     }
    ],
    "source_url": "https://www.texaslottery.com/export/sites/lottery/Games/Scratch_Offs/details.html_252699606.html",
@@ -4512,27 +4512,27 @@
     {
      "amount": 100,
      "printed": 81937,
-     "claimed": 61105
+     "claimed": 61109
     },
     {
      "amount": 50,
      "printed": 245572,
-     "claimed": 183689
+     "claimed": 183701
     },
     {
      "amount": 30,
      "printed": 326606,
-     "claimed": 244154
+     "claimed": 244177
     },
     {
      "amount": 20,
      "printed": 491144,
-     "claimed": 365584
+     "claimed": 365618
     },
     {
      "amount": 10,
      "printed": 980806,
-     "claimed": 718810
+     "claimed": 718885
     }
    ],
    "source_url": "https://www.texaslottery.com/export/sites/lottery/Games/Scratch_Offs/details.html_252699638.html",
@@ -4566,42 +4566,42 @@
     {
      "amount": 500,
      "printed": 4528,
-     "claimed": 4354
+     "claimed": 4355
     },
     {
      "amount": 200,
      "printed": 9264,
-     "claimed": 8893
+     "claimed": 8898
     },
     {
      "amount": 100,
      "printed": 54903,
-     "claimed": 52619
+     "claimed": 52630
     },
     {
      "amount": 50,
      "printed": 167391,
-     "claimed": 160499
+     "claimed": 160560
     },
     {
      "amount": 40,
      "printed": 95659,
-     "claimed": 90836
+     "claimed": 90866
     },
     {
      "amount": 30,
      "printed": 191325,
-     "claimed": 180167
+     "claimed": 180227
     },
     {
      "amount": 20,
      "printed": 628592,
-     "claimed": 594205
+     "claimed": 594406
     },
     {
      "amount": 10,
      "printed": 1393947,
-     "claimed": 1310934
+     "claimed": 1311358
     }
    ],
    "source_url": "https://www.texaslottery.com/export/sites/lottery/Games/Scratch_Offs/details.html_252699642.html",
@@ -4630,62 +4630,62 @@
     {
      "amount": 250,
      "printed": 4891,
-     "claimed": 4005
+     "claimed": 4008
     },
     {
      "amount": 80,
      "printed": 15227,
-     "claimed": 13211
+     "claimed": 13224
     },
     {
      "amount": 50,
      "printed": 32723,
-     "claimed": 27783
+     "claimed": 27799
     },
     {
      "amount": 33,
      "printed": 104571,
-     "claimed": 90811
+     "claimed": 90886
     },
     {
      "amount": 30,
      "printed": 217898,
-     "claimed": 183314
+     "claimed": 183452
     },
     {
      "amount": 20,
      "printed": 217776,
-     "claimed": 185712
+     "claimed": 185866
     },
     {
      "amount": 18,
      "printed": 326855,
-     "claimed": 282059
+     "claimed": 282309
     },
     {
      "amount": 15,
      "printed": 653747,
-     "claimed": 562641
+     "claimed": 563157
     },
     {
      "amount": 10,
      "printed": 653697,
-     "claimed": 552987
+     "claimed": 553475
     },
     {
      "amount": 8,
      "printed": 871780,
-     "claimed": 742464
+     "claimed": 743082
     },
     {
      "amount": 5,
      "printed": 1307019,
-     "claimed": 1090318
+     "claimed": 1091237
     },
     {
      "amount": 3,
      "printed": 3050228,
-     "claimed": 2501161
+     "claimed": 2503254
     }
    ],
    "source_url": "https://www.texaslottery.com/export/sites/lottery/Games/Scratch_Offs/details.html_252699667.html",
@@ -4724,22 +4724,22 @@
     {
      "amount": 500,
      "printed": 374050,
-     "claimed": 155413
+     "claimed": 155638
     },
     {
      "amount": 300,
      "printed": 187035,
-     "claimed": 77552
+     "claimed": 77688
     },
     {
      "amount": 200,
      "printed": 280463,
-     "claimed": 114847
+     "claimed": 115057
     },
     {
      "amount": 150,
      "printed": 561184,
-     "claimed": 229840
+     "claimed": 230203
     }
    ],
    "source_url": "https://www.texaslottery.com/export/sites/lottery/Games/Scratch_Offs/details.html_252699668.html",
@@ -4773,27 +4773,27 @@
     {
      "amount": 500,
      "printed": 103290,
-     "claimed": 75266
+     "claimed": 75306
     },
     {
      "amount": 200,
      "printed": 181127,
-     "claimed": 132051
+     "claimed": 132136
     },
     {
      "amount": 150,
      "printed": 301981,
-     "claimed": 219473
+     "claimed": 219620
     },
     {
      "amount": 100,
      "printed": 453117,
-     "claimed": 329606
+     "claimed": 329828
     },
     {
      "amount": 50,
      "printed": 603854,
-     "claimed": 437582
+     "claimed": 437914
     }
    ],
    "source_url": "https://www.texaslottery.com/export/sites/lottery/Games/Scratch_Offs/details.html_252699671.html",
@@ -4832,32 +4832,32 @@
     {
      "amount": 500,
      "printed": 8256,
-     "claimed": 3310
+     "claimed": 3317
     },
     {
      "amount": 200,
      "printed": 102652,
-     "claimed": 41379
+     "claimed": 41504
     },
     {
      "amount": 100,
      "printed": 327446,
-     "claimed": 131934
+     "claimed": 132321
     },
     {
      "amount": 50,
      "printed": 523815,
-     "claimed": 211047
+     "claimed": 211687
     },
     {
      "amount": 30,
      "printed": 458485,
-     "claimed": 183170
+     "claimed": 183661
     },
     {
      "amount": 20,
      "printed": 982465,
-     "claimed": 390921
+     "claimed": 392044
     }
    ],
    "source_url": "https://www.texaslottery.com/export/sites/lottery/Games/Scratch_Offs/details.html_252699703.html",
@@ -4891,27 +4891,27 @@
     {
      "amount": 500,
      "printed": 72448,
-     "claimed": 36736
+     "claimed": 36816
     },
     {
      "amount": 250,
      "printed": 113303,
-     "claimed": 57566
+     "claimed": 57673
     },
     {
      "amount": 150,
      "printed": 169941,
-     "claimed": 86188
+     "claimed": 86350
     },
     {
      "amount": 100,
      "printed": 566617,
-     "claimed": 285639
+     "claimed": 286247
     },
     {
      "amount": 75,
      "printed": 339468,
-     "claimed": 170926
+     "claimed": 171266
     }
    ],
    "source_url": "https://www.texaslottery.com/export/sites/lottery/Games/Scratch_Offs/details.html_252699706.html",
@@ -4955,22 +4955,22 @@
     {
      "amount": 500,
      "printed": 301489,
-     "claimed": 162734
+     "claimed": 162946
     },
     {
      "amount": 300,
      "printed": 100437,
-     "claimed": 53967
+     "claimed": 54051
     },
     {
      "amount": 200,
      "printed": 602484,
-     "claimed": 322424
+     "claimed": 322904
     },
     {
      "amount": 100,
      "printed": 803862,
-     "claimed": 430040
+     "claimed": 430670
     }
    ],
    "source_url": "https://www.texaslottery.com/export/sites/lottery/Games/Scratch_Offs/details.html_252700443.html",
@@ -4999,7 +4999,7 @@
     {
      "amount": 500,
      "printed": 1204,
-     "claimed": 763
+     "claimed": 764
     },
     {
      "amount": 200,
@@ -5009,27 +5009,27 @@
     {
      "amount": 100,
      "printed": 19976,
-     "claimed": 12827
+     "claimed": 12828
     },
     {
      "amount": 50,
      "printed": 114109,
-     "claimed": 73924
+     "claimed": 73930
     },
     {
      "amount": 20,
      "printed": 293130,
-     "claimed": 188305
+     "claimed": 188319
     },
     {
      "amount": 10,
      "printed": 586584,
-     "claimed": 372811
+     "claimed": 372851
     },
     {
      "amount": 5,
      "printed": 781645,
-     "claimed": 489538
+     "claimed": 489608
     }
    ],
    "source_url": "https://www.texaslottery.com/export/sites/lottery/Games/Scratch_Offs/details.html_252700474.html",
@@ -5068,22 +5068,22 @@
     {
      "amount": 500,
      "printed": 459042,
-     "claimed": 49100
+     "claimed": 49337
     },
     {
      "amount": 300,
      "printed": 458979,
-     "claimed": 48404
+     "claimed": 48679
     },
     {
      "amount": 200,
      "printed": 917874,
-     "claimed": 96495
+     "claimed": 96971
     },
     {
      "amount": 150,
      "printed": 764703,
-     "claimed": 79678
+     "claimed": 80122
     }
    ],
    "source_url": "https://www.texaslottery.com/export/sites/lottery/Games/Scratch_Offs/details.html_252700665.html",
@@ -5112,37 +5112,37 @@
     {
      "amount": 500,
      "printed": 2537,
-     "claimed": 1671
+     "claimed": 1674
     },
     {
      "amount": 100,
      "printed": 66501,
-     "claimed": 43828
+     "claimed": 43875
     },
     {
      "amount": 50,
      "printed": 336757,
-     "claimed": 221167
+     "claimed": 221361
     },
     {
      "amount": 20,
      "printed": 403915,
-     "claimed": 264471
+     "claimed": 264723
     },
     {
      "amount": 15,
      "printed": 807963,
-     "claimed": 527549
+     "claimed": 528088
     },
     {
      "amount": 10,
      "printed": 1346695,
-     "claimed": 874359
+     "claimed": 875184
     },
     {
      "amount": 5,
      "printed": 1750840,
-     "claimed": 1107753
+     "claimed": 1108867
     }
    ],
    "source_url": "https://www.texaslottery.com/export/sites/lottery/Games/Scratch_Offs/details.html_252701566.html",
