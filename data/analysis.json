@@ -1,7 +1,7 @@
 {
  "as_of": "12/12/2026",
- "collected_at": "2026-12-14T04:24:13.738247+00:00",
- "generated_at": "2026-12-14",
+ "collected_at": "2026-12-15T10:49:04.600755+00:00",
+ "generated_at": "2026-12-15",
  "realistic_ceiling": 5000,
  "tax_bands": [
   [
@@ -1799,7 +1799,7 @@
    "price": 20.0,
    "start_date": "07/21/25",
    "on_sale": true,
-   "closing": false,
+   "closing": true,
    "top_prizes_gone": false,
    "total_tickets": 24210225,
    "overall_odds": 3.29,
@@ -3407,6 +3407,141 @@
     }
    ],
    "score": 70.8547415967227
+  },
+  {
+   "game_no": 2796,
+   "name": "$1,000,000 Jackpot",
+   "price": 20.0,
+   "start_date": "01/04/27",
+   "on_sale": false,
+   "closing": false,
+   "top_prizes_gone": false,
+   "total_tickets": 6616500,
+   "overall_odds": 3.87,
+   "source_url": "https://www.texaslottery.com/export/sites/lottery/Games/Scratch_Offs/details.html_252698491.html",
+   "top_prize": 1000000,
+   "top_printed": 4,
+   "top_remaining": 4,
+   "original_rtp": 0.73550064233356,
+   "jackpot_rtp": 0.030227461648908032,
+   "rtp_ex_jackpot": 0.7052731806846521,
+   "realistic_rtp": 0.7025527091362502,
+   "tail_rtp": 0.03294793319730976,
+   "jackpot_dependency": 0.041097804555280656,
+   "est_sold_fraction": 2.9227340189287944e-06,
+   "est_remaining_tickets": 6616480.661730364,
+   "current_rtp": 0.7355005249463415,
+   "current_realistic_rtp": 0.7025524954507051,
+   "current_jackpot_rtp": 0.030227549995996715,
+   "after_tax_rtp": 0.723309754032956,
+   "after_tax_realistic_rtp": 0.7025524954507051,
+   "ordinary_health": 0.9999996958441091,
+   "rare_health": 1.0000029227425613,
+   "top_health": 1.0000029227425613,
+   "ordinary_remaining_frac": 0.9999967731109791,
+   "rare_remaining_frac": 1.0,
+   "ev_per_ticket": 14.710010498926831,
+   "realistic_ev_per_ticket": 14.051049909014102,
+   "loss_per_100": 26.449947505365845,
+   "realistic_loss_per_100": 29.74475045492949,
+   "after_tax_loss_per_100": 27.669024596704396,
+   "p_any_prize": 0.25855467392125747,
+   "top_prize_odds": 1654120.165432591,
+   "tiers": {
+    "small": {
+     "label": "$100 or less",
+     "rtp": 0.6000052898057886,
+     "current_rtp": 0.6000047764005364,
+     "printed": 1654103,
+     "remaining": 1654098,
+     "relative_depletion": 1.0342324510626002,
+     "p_per_1000": 0.99999943355185
+    },
+    "common": {
+     "label": "$101 - $1,000",
+     "rtp": 0.09751454696591853,
+     "current_rtp": 0.0975148319758353,
+     "printed": 56269,
+     "remaining": 56269,
+     "relative_depletion": 0.0,
+     "p_per_1000": 0.3475605411594791
+    },
+    "significant": {
+     "label": "$1,001 - $5,000",
+     "rtp": 0.005032872364543187,
+     "current_rtp": 0.005032887074333453,
+     "printed": 333,
+     "remaining": 333,
+     "relative_depletion": 0.0,
+     "p_per_1000": 0.002513343115193578
+    },
+    "large": {
+     "label": "$5,001 - $100,000",
+     "rtp": 0.002720471548401723,
+     "current_rtp": 0.002720479499639704,
+     "printed": 18,
+     "remaining": 18,
+     "relative_depletion": 0.0,
+     "p_per_1000": 0.00013601490914261216
+    },
+    "jackpot_class": {
+     "label": "above $100,000",
+     "rtp": 0.030227461648908032,
+     "current_rtp": 0.030227549995996715,
+     "printed": 4,
+     "remaining": 4,
+     "relative_depletion": 0.0,
+     "p_per_1000": 3.0227102285396157e-05
+    }
+   },
+   "prizes": [
+    {
+     "amount": 1000000,
+     "printed": 4,
+     "claimed": 0
+    },
+    {
+     "amount": 20000,
+     "printed": 18,
+     "claimed": 0
+    },
+    {
+     "amount": 2000,
+     "printed": 333,
+     "claimed": 0
+    },
+    {
+     "amount": 500,
+     "printed": 5501,
+     "claimed": 0
+    },
+    {
+     "amount": 200,
+     "printed": 50768,
+     "claimed": 0
+    },
+    {
+     "amount": 100,
+     "printed": 396965,
+     "claimed": 2
+    },
+    {
+     "amount": 50,
+     "printed": 264780,
+     "claimed": 0
+    },
+    {
+     "amount": 40,
+     "printed": 330802,
+     "claimed": 2
+    },
+    {
+     "amount": 20,
+     "printed": 661556,
+     "claimed": 1
+    }
+   ],
+   "score": 70.25524954507051
   },
   {
    "game_no": 2650,
@@ -7449,6 +7584,146 @@
    "score": 65.2689785427584
   },
   {
+   "game_no": 2795,
+   "name": "$500,000 Jackpot",
+   "price": 10.0,
+   "start_date": "01/04/27",
+   "on_sale": false,
+   "closing": false,
+   "top_prizes_gone": false,
+   "total_tickets": 9780900,
+   "overall_odds": 3.99,
+   "source_url": "https://www.texaslottery.com/export/sites/lottery/Games/Scratch_Offs/details.html_252698492.html",
+   "top_prize": 500000,
+   "top_printed": 4,
+   "top_remaining": 4,
+   "original_rtp": 0.6731187314050854,
+   "jackpot_rtp": 0.02044801603124457,
+   "rtp_ex_jackpot": 0.6526707153738408,
+   "realistic_rtp": 0.6519550348127473,
+   "tail_rtp": 0.02116369659233813,
+   "jackpot_dependency": 0.030378022594261866,
+   "est_sold_fraction": 4.894572938314105e-06,
+   "est_remaining_tickets": 9780852.126671547,
+   "current_rtp": 0.6731183453890375,
+   "current_realistic_rtp": 0.6519545452089357,
+   "current_jackpot_rtp": 0.020448116116040353,
+   "after_tax_rtp": 0.6652877393223998,
+   "after_tax_realistic_rtp": 0.6519545452089357,
+   "ordinary_health": 0.9999992490221173,
+   "rare_health": 1.0000048945968953,
+   "top_health": 1.0000048945968953,
+   "ordinary_remaining_frac": 0.9999943544528548,
+   "rare_remaining_frac": 1.0,
+   "ev_per_ticket": 6.731183453890375,
+   "realistic_ev_per_ticket": 6.519545452089357,
+   "loss_per_100": 32.688165461096254,
+   "realistic_loss_per_100": 34.80454547910643,
+   "after_tax_loss_per_100": 33.47122606776002,
+   "p_any_prize": 0.25066149331861076,
+   "top_prize_odds": 2445213.031667887,
+   "tiers": {
+    "small": {
+     "label": "$100 or less",
+     "rtp": 0.6253613675633122,
+     "current_rtp": 0.6253607477942195,
+     "printed": 2440717,
+     "remaining": 2440705,
+     "relative_depletion": 1.004497858621053,
+     "p_per_1000": 0.9999999999996589
+    },
+    "common": {
+     "label": "$101 - $1,000",
+     "rtp": 0.024507969614248178,
+     "current_rtp": 0.024508089570880163,
+     "printed": 10865,
+     "remaining": 10865,
+     "relative_depletion": 0.0,
+     "p_per_1000": 0.10519202360403845
+    },
+    "significant": {
+     "label": "$1,001 - $5,000",
+     "rtp": 0.002085697635186946,
+     "current_rtp": 0.002085707843836116,
+     "printed": 102,
+     "remaining": 102,
+     "relative_depletion": 0.0,
+     "p_per_1000": 0.0010423157708335795
+    },
+    "large": {
+     "label": "$5,001 - $100,000",
+     "rtp": 0.0007156805610935599,
+     "current_rtp": 0.0007156840640614123,
+     "printed": 7,
+     "remaining": 7,
+     "relative_depletion": 0.0,
+     "p_per_1000": 7.156587105228152e-05
+    },
+    "jackpot_class": {
+     "label": "above $100,000",
+     "rtp": 0.02044801603124457,
+     "current_rtp": 0.020448116116040353,
+     "printed": 4,
+     "remaining": 4,
+     "relative_depletion": 0.0,
+     "p_per_1000": 4.089540435670003e-05
+    }
+   },
+   "prizes": [
+    {
+     "amount": 500000,
+     "printed": 4,
+     "claimed": 0
+    },
+    {
+     "amount": 10000,
+     "printed": 7,
+     "claimed": 0
+    },
+    {
+     "amount": 2000,
+     "printed": 102,
+     "claimed": 0
+    },
+    {
+     "amount": 500,
+     "printed": 747,
+     "claimed": 0
+    },
+    {
+     "amount": 200,
+     "printed": 10118,
+     "claimed": 0
+    },
+    {
+     "amount": 100,
+     "printed": 93270,
+     "claimed": 1
+    },
+    {
+     "amount": 50,
+     "printed": 391246,
+     "claimed": 2
+    },
+    {
+     "amount": 30,
+     "printed": 293396,
+     "claimed": 2
+    },
+    {
+     "amount": 20,
+     "printed": 684674,
+     "claimed": 3
+    },
+    {
+     "amount": 10,
+     "printed": 978131,
+     "claimed": 4
+    }
+   ],
+   "score": 65.19545452089358
+  },
+  {
    "game_no": 2741,
    "name": "Texas Loteria",
    "price": 3.0,
@@ -9009,6 +9284,141 @@
    "score": 63.15977632417624
   },
   {
+   "game_no": 2794,
+   "name": "$200,000 Jackpot",
+   "price": 5.0,
+   "start_date": "01/04/27",
+   "on_sale": false,
+   "closing": false,
+   "top_prizes_gone": false,
+   "total_tickets": 13392225,
+   "overall_odds": 4.26,
+   "source_url": "https://www.texaslottery.com/export/sites/lottery/Games/Scratch_Offs/details.html_252698493.html",
+   "top_prize": 200000,
+   "top_printed": 4,
+   "top_remaining": 4,
+   "original_rtp": 0.6424735247503682,
+   "jackpot_rtp": 0.011947230575949852,
+   "rtp_ex_jackpot": 0.6305262941744184,
+   "realistic_rtp": 0.6305262941744184,
+   "tail_rtp": 0.011947230575949852,
+   "jackpot_dependency": 0.018595677667172236,
+   "est_sold_fraction": 6.038967870466046e-06,
+   "est_remaining_tickets": 13392144.124783512,
+   "current_rtp": 0.6424740444718808,
+   "current_realistic_rtp": 0.6305267417465537,
+   "current_jackpot_rtp": 0.011947302725327147,
+   "after_tax_rtp": 0.6379101748308058,
+   "after_tax_realistic_rtp": 0.6303833741138497,
+   "ordinary_health": 1.0000007098389703,
+   "rare_health": 1.0000060390043397,
+   "top_health": 1.0000060390043397,
+   "ordinary_remaining_frac": 0.9999946708668132,
+   "rare_remaining_frac": 1.0,
+   "ev_per_ticket": 3.212370222359404,
+   "realistic_ev_per_ticket": 3.1526337087327683,
+   "loss_per_100": 35.75259555281192,
+   "realistic_loss_per_100": 36.947325825344635,
+   "after_tax_loss_per_100": 36.20898251691942,
+   "p_any_prize": 0.23492981935414017,
+   "top_prize_odds": 3348036.031195878,
+   "tiers": {
+    "small": {
+     "label": "$100 or less",
+     "rtp": 0.6241046577398454,
+     "current_rtp": 0.6241050665316903,
+     "printed": 3145441,
+     "remaining": 3145422,
+     "relative_depletion": 1.0002517929918253,
+     "p_per_1000": 1.0
+    },
+    "common": {
+     "label": "$101 - $1,000",
+     "rtp": 0.005824274905775553,
+     "current_rtp": 0.005824310078596984,
+     "printed": 780,
+     "remaining": 780,
+     "relative_depletion": 0.0,
+     "p_per_1000": 0.011581372960510428
+    },
+    "significant": {
+     "label": "$1,001 - $5,000",
+     "rtp": 0.0005973615287974926,
+     "current_rtp": 0.0005973651362663573,
+     "printed": 8,
+     "remaining": 8,
+     "relative_depletion": 0.0,
+     "p_per_1000": 0.00011946592631151276
+    },
+    "large": {
+     "label": "$5,001 - $100,000",
+     "rtp": 0.0,
+     "current_rtp": 0.0,
+     "printed": 0,
+     "remaining": 0,
+     "relative_depletion": 0.0,
+     "p_per_1000": 0.0
+    },
+    "jackpot_class": {
+     "label": "above $100,000",
+     "rtp": 0.011947230575949852,
+     "current_rtp": 0.011947302725327147,
+     "printed": 4,
+     "remaining": 4,
+     "relative_depletion": 0.0,
+     "p_per_1000": 5.973473835518828e-05
+    }
+   },
+   "prizes": [
+    {
+     "amount": 200000,
+     "printed": 4,
+     "claimed": 0
+    },
+    {
+     "amount": 5000,
+     "printed": 8,
+     "claimed": 0
+    },
+    {
+     "amount": 500,
+     "printed": 780,
+     "claimed": 0
+    },
+    {
+     "amount": 100,
+     "printed": 20601,
+     "claimed": 0
+    },
+    {
+     "amount": 50,
+     "printed": 178716,
+     "claimed": 2
+    },
+    {
+     "amount": 25,
+     "printed": 446092,
+     "claimed": 0
+    },
+    {
+     "amount": 15,
+     "printed": 267768,
+     "claimed": 1
+    },
+    {
+     "amount": 10,
+     "printed": 892942,
+     "claimed": 6
+    },
+    {
+     "amount": 5,
+     "printed": 1339322,
+     "claimed": 10
+    }
+   ],
+   "score": 63.052674174655365
+  },
+  {
    "game_no": 2647,
    "name": "Cash Line Bingo",
    "price": 2.0,
@@ -10172,6 +10582,156 @@
     }
    ],
    "score": 61.10160719130594
+  },
+  {
+   "game_no": 2793,
+   "name": "$60,000 Jackpot Word Search",
+   "price": 3.0,
+   "start_date": "01/04/27",
+   "on_sale": false,
+   "closing": false,
+   "top_prizes_gone": false,
+   "total_tickets": 12127375,
+   "overall_odds": 4.47,
+   "source_url": "https://www.texaslottery.com/export/sites/lottery/Games/Scratch_Offs/details.html_252698494.html",
+   "top_prize": 60000,
+   "top_printed": 4,
+   "top_remaining": 4,
+   "original_rtp": 0.6173760053872609,
+   "jackpot_rtp": 0.006596646017790329,
+   "rtp_ex_jackpot": 0.6107793593694706,
+   "realistic_rtp": 0.6107793593694706,
+   "tail_rtp": 0.006596646017790329,
+   "jackpot_dependency": 0.01068497311237818,
+   "est_sold_fraction": 9.211787845893422e-06,
+   "est_remaining_tickets": 12127263.285194373,
+   "current_rtp": 0.6173758929717175,
+   "current_realistic_rtp": 0.6107791861864638,
+   "current_jackpot_rtp": 0.006596706785253717,
+   "after_tax_rtp": 0.6149351114611736,
+   "after_tax_realistic_rtp": 0.6107791861864638,
+   "ordinary_health": 0.9999997164556985,
+   "rare_health": 1.0000092118727038,
+   "top_health": 1.0000092118727038,
+   "ordinary_remaining_frac": 0.9999905046704646,
+   "rare_remaining_frac": 1.0,
+   "ev_per_ticket": 1.8521276789151524,
+   "realistic_ev_per_ticket": 1.8323375585593913,
+   "loss_per_100": 38.262410702828255,
+   "realistic_loss_per_100": 38.92208138135362,
+   "after_tax_loss_per_100": 38.50648885388264,
+   "p_any_prize": 0.2237841247590678,
+   "top_prize_odds": 3031815.821298593,
+   "tiers": {
+    "small": {
+     "label": "$100 or less",
+     "rtp": 0.600477597171688,
+     "current_rtp": 0.6004773290901593,
+     "printed": 2712061,
+     "remaining": 2712036,
+     "relative_depletion": 1.0006832442190643,
+     "p_per_1000": 1.0
+    },
+    "common": {
+     "label": "$101 - $1,000",
+     "rtp": 0.00920232119481751,
+     "current_rtp": 0.009202405965428935,
+     "printed": 1829,
+     "remaining": 1829,
+     "relative_depletion": 0.0,
+     "p_per_1000": 0.04903326337785863
+    },
+    "significant": {
+     "label": "$1,001 - $5,000",
+     "rtp": 0.001099441002965055,
+     "current_rtp": 0.0010994511308756196,
+     "printed": 20,
+     "remaining": 20,
+     "relative_depletion": 0.0,
+     "p_per_1000": 0.0005495749470727507
+    },
+    "large": {
+     "label": "$5,001 - $100,000",
+     "rtp": 0.006596646017790329,
+     "current_rtp": 0.006596706785253717,
+     "printed": 4,
+     "remaining": 4,
+     "relative_depletion": 0.0,
+     "p_per_1000": 0.0001099390874752526
+    },
+    "jackpot_class": {
+     "label": "above $100,000",
+     "rtp": 0.0,
+     "current_rtp": 0.0,
+     "printed": 0,
+     "remaining": 0,
+     "relative_depletion": 0.0,
+     "p_per_1000": 0.0
+    }
+   },
+   "prizes": [
+    {
+     "amount": 60000,
+     "printed": 4,
+     "claimed": 0
+    },
+    {
+     "amount": 2000,
+     "printed": 20,
+     "claimed": 0
+    },
+    {
+     "amount": 300,
+     "printed": 403,
+     "claimed": 0
+    },
+    {
+     "amount": 150,
+     "printed": 1426,
+     "claimed": 0
+    },
+    {
+     "amount": 90,
+     "printed": 7570,
+     "claimed": 0
+    },
+    {
+     "amount": 45,
+     "printed": 12193,
+     "claimed": 0
+    },
+    {
+     "amount": 30,
+     "printed": 72668,
+     "claimed": 0
+    },
+    {
+     "amount": 20,
+     "printed": 145404,
+     "claimed": 2
+    },
+    {
+     "amount": 15,
+     "printed": 340125,
+     "claimed": 6
+    },
+    {
+     "amount": 10,
+     "printed": 436378,
+     "claimed": 4
+    },
+    {
+     "amount": 5,
+     "printed": 484861,
+     "claimed": 1
+    },
+    {
+     "amount": 3,
+     "printed": 1212862,
+     "claimed": 12
+    }
+   ],
+   "score": 61.07791861864638
   },
   {
    "game_no": 2632,
